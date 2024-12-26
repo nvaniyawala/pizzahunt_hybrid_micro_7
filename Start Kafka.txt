@@ -1,0 +1,13 @@
+1. Start Kafka,
+	i. First start zookeeper with the bellow command(Git bash): cd into kafka:
+		bin/zookeeper-server-start.sh config/zookeeper.properties
+	ii. Next start kafka cluster in the kafka folder(Git bash):
+		bin/kafka-server-start.sh config/server.properties
+2. Start pizzadb, if localy, use k8s' port-forward command:
+	kubectl port-forward svc/pizzadb 3306:3306
+3. Start the runkafka.bat command
+4. Start the front end using:
+	npm run dev
+
+
+ bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic payment-request
