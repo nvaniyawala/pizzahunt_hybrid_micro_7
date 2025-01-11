@@ -1,0 +1,1034 @@
+[2025-01-02 06:00:17,020] INFO Reading configuration from: config/zookeeper.properties (org.apache.zookeeper.server.quorum.QuorumPeerConfig)
+[2025-01-02 06:00:17,024] WARN config\zookeeper.properties is relative. Prepend .\ to indicate that you're sure! (org.apache.zookeeper.server.quorum.QuorumPeerConfig)
+[2025-01-02 06:00:17,025] WARN \tmp\zookeeper is relative. Prepend .\ to indicate that you're sure! (org.apache.zookeeper.server.quorum.QuorumPeerConfig)
+[2025-01-02 06:00:17,031] INFO clientPortAddress is 0.0.0.0:2181 (org.apache.zookeeper.server.quorum.QuorumPeerConfig)
+[2025-01-02 06:00:17,031] INFO secureClientPort is not set (org.apache.zookeeper.server.quorum.QuorumPeerConfig)
+[2025-01-02 06:00:17,035] INFO autopurge.snapRetainCount set to 3 (org.apache.zookeeper.server.DatadirCleanupManager)
+[2025-01-02 06:00:17,037] INFO autopurge.purgeInterval set to 0 (org.apache.zookeeper.server.DatadirCleanupManager)
+[2025-01-02 06:00:17,037] INFO Purge task is not scheduled. (org.apache.zookeeper.server.DatadirCleanupManager)
+[2025-01-02 06:00:17,037] WARN Either no config or no quorum defined in config, running  in standalone mode (org.apache.zookeeper.server.quorum.QuorumPeerMain)
+[2025-01-02 06:00:17,041] INFO Log4j found with jmx enabled. (org.apache.zookeeper.jmx.ManagedUtil)
+[2025-01-02 06:00:17,061] INFO Reading configuration from: config/zookeeper.properties (org.apache.zookeeper.server.quorum.QuorumPeerConfig)
+[2025-01-02 06:00:17,062] WARN config\zookeeper.properties is relative. Prepend .\ to indicate that you're sure! (org.apache.zookeeper.server.quorum.QuorumPeerConfig)
+[2025-01-02 06:00:17,062] WARN \tmp\zookeeper is relative. Prepend .\ to indicate that you're sure! (org.apache.zookeeper.server.quorum.QuorumPeerConfig)
+[2025-01-02 06:00:17,062] INFO clientPortAddress is 0.0.0.0:2181 (org.apache.zookeeper.server.quorum.QuorumPeerConfig)
+[2025-01-02 06:00:17,062] INFO secureClientPort is not set (org.apache.zookeeper.server.quorum.QuorumPeerConfig)
+[2025-01-02 06:00:17,062] INFO Starting server (org.apache.zookeeper.server.ZooKeeperServerMain)
+[2025-01-02 06:00:17,066] INFO zookeeper.snapshot.trust.empty : false (org.apache.zookeeper.server.persistence.FileTxnSnapLog)
+[2025-01-02 06:00:17,089] INFO Server environment:zookeeper.version=3.5.7-f0fdd52973d373ffd9c86b81d99842dc2c7f660e, built on 02/10/2020 11:30 GMT (org.apache.zookeeper.server.ZooKeeperServer)
+[2025-01-02 06:00:17,089] INFO Server environment:host.name=MiNi (org.apache.zookeeper.server.ZooKeeperServer)
+[2025-01-02 06:00:17,089] INFO Server environment:java.version=1.8.0_231 (org.apache.zookeeper.server.ZooKeeperServer)
+[2025-01-02 06:00:17,089] INFO Server environment:java.vendor=Oracle Corporation (org.apache.zookeeper.server.ZooKeeperServer)
+[2025-01-02 06:00:17,089] INFO Server environment:java.home=C:\Program Files\Java\jre1.8.0_231 (org.apache.zookeeper.server.ZooKeeperServer)
+[2025-01-02 06:00:17,090] INFO Server environment:java.class.path=N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\activation-1.1.1.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\aopalliance-repackaged-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\argparse4j-0.7.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\audience-annotations-0.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\commons-cli-1.4.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\commons-lang3-3.8.1.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\connect-api-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\connect-basic-auth-extension-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\connect-file-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\connect-json-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\connect-mirror-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\connect-mirror-client-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\connect-runtime-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\connect-transforms-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\hk2-api-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\hk2-locator-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\hk2-utils-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jackson-annotations-2.10.2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jackson-core-2.10.2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jackson-databind-2.10.2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jackson-dataformat-csv-2.10.2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jackson-datatype-jdk8-2.10.2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jackson-jaxrs-base-2.10.2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jackson-jaxrs-json-provider-2.10.2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jackson-module-jaxb-annotations-2.10.2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jackson-module-paranamer-2.10.2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jackson-module-scala_2.12-2.10.2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jakarta.activation-api-1.2.1.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jakarta.annotation-api-1.3.4.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jakarta.inject-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jakarta.ws.rs-api-2.1.5.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jakarta.xml.bind-api-2.3.2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\javassist-3.22.0-CR2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\javassist-3.26.0-GA.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\javax.servlet-api-3.1.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\javax.ws.rs-api-2.1.1.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jaxb-api-2.3.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jersey-client-2.28.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jersey-common-2.28.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jersey-container-servlet-2.28.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jersey-container-servlet-core-2.28.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jersey-hk2-2.28.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jersey-media-jaxb-2.28.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jersey-server-2.28.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jetty-client-9.4.24.v20191120.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jetty-continuation-9.4.24.v20191120.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jetty-http-9.4.24.v20191120.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jetty-io-9.4.24.v20191120.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jetty-security-9.4.24.v20191120.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jetty-server-9.4.24.v20191120.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jetty-servlet-9.4.24.v20191120.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jetty-servlets-9.4.24.v20191120.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jetty-util-9.4.24.v20191120.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jopt-simple-5.0.4.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\kafka-clients-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\kafka-log4j-appender-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\kafka-streams-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\kafka-streams-examples-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\kafka-streams-scala_2.12-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\kafka-streams-test-utils-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\kafka-tools-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\kafka_2.12-2.5.0-sources.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\kafka_2.12-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\log4j-1.2.17.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\lz4-java-1.7.1.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\maven-artifact-3.6.3.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\metrics-core-2.2.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\netty-buffer-4.1.45.Final.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\netty-codec-4.1.45.Final.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\netty-common-4.1.45.Final.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\netty-handler-4.1.45.Final.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\netty-resolver-4.1.45.Final.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\netty-transport-4.1.45.Final.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\netty-transport-native-epoll-4.1.45.Final.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\netty-transport-native-unix-common-4.1.45.Final.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\osgi-resource-locator-1.0.1.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\paranamer-2.8.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\plexus-utils-3.2.1.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\reflections-0.9.12.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\rocksdbjni-5.18.3.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\scala-collection-compat_2.12-2.1.3.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\scala-java8-compat_2.12-0.9.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\scala-library-2.12.10.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\scala-logging_2.12-3.9.2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\scala-reflect-2.12.10.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\slf4j-api-1.7.30.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\slf4j-log4j12-1.7.30.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\snappy-java-1.1.7.3.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\validation-api-2.0.1.Final.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\zookeeper-3.5.7.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\zookeeper-jute-3.5.7.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\zstd-jni-1.4.4-7.jar (org.apache.zookeeper.server.ZooKeeperServer)
+[2025-01-02 06:00:17,094] INFO Server environment:java.library.path=C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\91800\bin;C:\Python312\Scripts;C:\Python312;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files (x86)\Microsoft SQL Server\150\DTS\Binn;C:\Program Files\Azure Data Studio\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn;C:\Program Files (x86)\Microsoft SQL Server\150\Tools\Binn;C:\Program Files\Microsoft SQL Server\150\Tools\Binn;C:\Program Files\Microsoft SQL Server\150\DTS\Binn;C:\ProgramData\chocolatey\bin;C:\Users\91800\AppData\Roaming\nvm;C:\Program Files\nodejs;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Kubernetes\Minikube;C:\Program Files\Git\cmd;C:\WINDOWS\system32\config\systemprofile\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Azure Data Studio\bin;C:\Users\91800\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\91800\AppData\Roaming\npm;C:\Users\91800\AppData\Roaming\nvm;C:\Program Files\nodejs;C:\Users\91800\AppData\Local\Programs\Lens\resources\cli\bin;. (org.apache.zookeeper.server.ZooKeeperServer)
+[2025-01-02 06:00:17,094] INFO Server environment:java.io.tmpdir=C:\Users\91800\AppData\Local\Temp\ (org.apache.zookeeper.server.ZooKeeperServer)
+[2025-01-02 06:00:17,095] INFO Server environment:java.compiler=<NA> (org.apache.zookeeper.server.ZooKeeperServer)
+[2025-01-02 06:00:17,095] INFO Server environment:os.name=Windows 10 (org.apache.zookeeper.server.ZooKeeperServer)
+[2025-01-02 06:00:17,095] INFO Server environment:os.arch=amd64 (org.apache.zookeeper.server.ZooKeeperServer)
+[2025-01-02 06:00:17,095] INFO Server environment:os.version=10.0 (org.apache.zookeeper.server.ZooKeeperServer)
+[2025-01-02 06:00:17,095] INFO Server environment:user.name=91800 (org.apache.zookeeper.server.ZooKeeperServer)
+[2025-01-02 06:00:17,096] INFO Server environment:user.home=C:\Users\91800 (org.apache.zookeeper.server.ZooKeeperServer)
+[2025-01-02 06:00:17,096] INFO Server environment:user.dir=N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0 (org.apache.zookeeper.server.ZooKeeperServer)
+[2025-01-02 06:00:17,096] INFO Server environment:os.memory.free=496MB (org.apache.zookeeper.server.ZooKeeperServer)
+[2025-01-02 06:00:17,096] INFO Server environment:os.memory.max=512MB (org.apache.zookeeper.server.ZooKeeperServer)
+[2025-01-02 06:00:17,096] INFO Server environment:os.memory.total=512MB (org.apache.zookeeper.server.ZooKeeperServer)
+[2025-01-02 06:00:17,098] INFO minSessionTimeout set to 6000 (org.apache.zookeeper.server.ZooKeeperServer)
+[2025-01-02 06:00:17,099] INFO maxSessionTimeout set to 60000 (org.apache.zookeeper.server.ZooKeeperServer)
+[2025-01-02 06:00:17,099] INFO Created server with tickTime 3000 minSessionTimeout 6000 maxSessionTimeout 60000 datadir \tmp\zookeeper\version-2 snapdir \tmp\zookeeper\version-2 (org.apache.zookeeper.server.ZooKeeperServer)
+[2025-01-02 06:00:17,118] INFO Using org.apache.zookeeper.server.NIOServerCnxnFactory as server connection factory (org.apache.zookeeper.server.ServerCnxnFactory)
+[2025-01-02 06:00:17,121] INFO Configuring NIO connection handler with 10s sessionless connection timeout, 2 selector thread(s), 24 worker threads, and 64 kB direct buffers. (org.apache.zookeeper.server.NIOServerCnxnFactory)
+[2025-01-02 06:00:17,126] INFO binding to port 0.0.0.0/0.0.0.0:2181 (org.apache.zookeeper.server.NIOServerCnxnFactory)
+[2025-01-02 06:00:17,152] INFO zookeeper.snapshotSizeFactor = 0.33 (org.apache.zookeeper.server.ZKDatabase)
+[2025-01-02 06:00:17,169] INFO Reading snapshot \tmp\zookeeper\version-2\snapshot.215 (org.apache.zookeeper.server.persistence.FileSnap)
+[2025-01-02 06:00:17,218] INFO Snapshotting: 0x24c to \tmp\zookeeper\version-2\snapshot.24c (org.apache.zookeeper.server.persistence.FileTxnSnapLog)
+[2025-01-02 06:00:17,246] INFO Using checkIntervalMs=60000 maxPerMinute=10000 (org.apache.zookeeper.server.ContainerManager)
+[2025-01-02 06:00:37,113] INFO Expiring session 0x100313124ac0002, timeout of 18000ms exceeded (org.apache.zookeeper.server.ZooKeeperServer)
+[2025-01-02 06:00:37,116] INFO Creating new log file: log.24d (org.apache.zookeeper.server.persistence.FileTxnLog)
+[2025-01-02 06:00:46,451] INFO Registered kafka:type=kafka.Log4jController MBean (kafka.utils.Log4jControllerRegistration$)
+[2025-01-02 06:00:47,061] INFO Setting -D jdk.tls.rejectClientInitiatedRenegotiation=true to disable client-initiated TLS renegotiation (org.apache.zookeeper.common.X509Util)
+[2025-01-02 06:00:47,121] INFO starting (kafka.server.KafkaServer)
+[2025-01-02 06:00:47,123] INFO Connecting to zookeeper on localhost:2181 (kafka.server.KafkaServer)
+[2025-01-02 06:00:47,148] INFO [ZooKeeperClient Kafka server] Initializing a new session to localhost:2181. (kafka.zookeeper.ZooKeeperClient)
+[2025-01-02 06:00:47,163] INFO Client environment:zookeeper.version=3.5.7-f0fdd52973d373ffd9c86b81d99842dc2c7f660e, built on 02/10/2020 11:30 GMT (org.apache.zookeeper.ZooKeeper)
+[2025-01-02 06:00:47,163] INFO Client environment:host.name=MiNi (org.apache.zookeeper.ZooKeeper)
+[2025-01-02 06:00:47,164] INFO Client environment:java.version=1.8.0_231 (org.apache.zookeeper.ZooKeeper)
+[2025-01-02 06:00:47,164] INFO Client environment:java.vendor=Oracle Corporation (org.apache.zookeeper.ZooKeeper)
+[2025-01-02 06:00:47,164] INFO Client environment:java.home=C:\Program Files\Java\jre1.8.0_231 (org.apache.zookeeper.ZooKeeper)
+[2025-01-02 06:00:47,164] INFO Client environment:java.class.path=N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\activation-1.1.1.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\aopalliance-repackaged-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\argparse4j-0.7.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\audience-annotations-0.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\commons-cli-1.4.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\commons-lang3-3.8.1.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\connect-api-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\connect-basic-auth-extension-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\connect-file-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\connect-json-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\connect-mirror-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\connect-mirror-client-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\connect-runtime-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\connect-transforms-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\hk2-api-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\hk2-locator-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\hk2-utils-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jackson-annotations-2.10.2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jackson-core-2.10.2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jackson-databind-2.10.2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jackson-dataformat-csv-2.10.2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jackson-datatype-jdk8-2.10.2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jackson-jaxrs-base-2.10.2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jackson-jaxrs-json-provider-2.10.2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jackson-module-jaxb-annotations-2.10.2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jackson-module-paranamer-2.10.2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jackson-module-scala_2.12-2.10.2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jakarta.activation-api-1.2.1.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jakarta.annotation-api-1.3.4.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jakarta.inject-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jakarta.ws.rs-api-2.1.5.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jakarta.xml.bind-api-2.3.2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\javassist-3.22.0-CR2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\javassist-3.26.0-GA.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\javax.servlet-api-3.1.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\javax.ws.rs-api-2.1.1.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jaxb-api-2.3.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jersey-client-2.28.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jersey-common-2.28.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jersey-container-servlet-2.28.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jersey-container-servlet-core-2.28.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jersey-hk2-2.28.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jersey-media-jaxb-2.28.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jersey-server-2.28.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jetty-client-9.4.24.v20191120.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jetty-continuation-9.4.24.v20191120.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jetty-http-9.4.24.v20191120.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jetty-io-9.4.24.v20191120.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jetty-security-9.4.24.v20191120.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jetty-server-9.4.24.v20191120.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jetty-servlet-9.4.24.v20191120.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jetty-servlets-9.4.24.v20191120.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jetty-util-9.4.24.v20191120.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\jopt-simple-5.0.4.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\kafka-clients-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\kafka-log4j-appender-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\kafka-streams-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\kafka-streams-examples-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\kafka-streams-scala_2.12-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\kafka-streams-test-utils-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\kafka-tools-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\kafka_2.12-2.5.0-sources.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\kafka_2.12-2.5.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\log4j-1.2.17.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\lz4-java-1.7.1.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\maven-artifact-3.6.3.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\metrics-core-2.2.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\netty-buffer-4.1.45.Final.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\netty-codec-4.1.45.Final.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\netty-common-4.1.45.Final.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\netty-handler-4.1.45.Final.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\netty-resolver-4.1.45.Final.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\netty-transport-4.1.45.Final.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\netty-transport-native-epoll-4.1.45.Final.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\netty-transport-native-unix-common-4.1.45.Final.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\osgi-resource-locator-1.0.1.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\paranamer-2.8.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\plexus-utils-3.2.1.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\reflections-0.9.12.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\rocksdbjni-5.18.3.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\scala-collection-compat_2.12-2.1.3.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\scala-java8-compat_2.12-0.9.0.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\scala-library-2.12.10.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\scala-logging_2.12-3.9.2.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\scala-reflect-2.12.10.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\slf4j-api-1.7.30.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\slf4j-log4j12-1.7.30.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\snappy-java-1.1.7.3.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\validation-api-2.0.1.Final.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\zookeeper-3.5.7.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\zookeeper-jute-3.5.7.jar;N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0\libs\zstd-jni-1.4.4-7.jar (org.apache.zookeeper.ZooKeeper)
+[2025-01-02 06:00:47,168] INFO Client environment:java.library.path=C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\91800\bin;C:\Python312\Scripts;C:\Python312;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files (x86)\Microsoft SQL Server\150\DTS\Binn;C:\Program Files\Azure Data Studio\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn;C:\Program Files (x86)\Microsoft SQL Server\150\Tools\Binn;C:\Program Files\Microsoft SQL Server\150\Tools\Binn;C:\Program Files\Microsoft SQL Server\150\DTS\Binn;C:\ProgramData\chocolatey\bin;C:\Users\91800\AppData\Roaming\nvm;C:\Program Files\nodejs;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Kubernetes\Minikube;C:\Program Files\Git\cmd;C:\WINDOWS\system32\config\systemprofile\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Azure Data Studio\bin;C:\Users\91800\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\91800\AppData\Roaming\npm;C:\Users\91800\AppData\Roaming\nvm;C:\Program Files\nodejs;C:\Users\91800\AppData\Local\Programs\Lens\resources\cli\bin;. (org.apache.zookeeper.ZooKeeper)
+[2025-01-02 06:00:47,168] INFO Client environment:java.io.tmpdir=C:\Users\91800\AppData\Local\Temp\ (org.apache.zookeeper.ZooKeeper)
+[2025-01-02 06:00:47,168] INFO Client environment:java.compiler=<NA> (org.apache.zookeeper.ZooKeeper)
+[2025-01-02 06:00:47,169] INFO Client environment:os.name=Windows 10 (org.apache.zookeeper.ZooKeeper)
+[2025-01-02 06:00:47,169] INFO Client environment:os.arch=amd64 (org.apache.zookeeper.ZooKeeper)
+[2025-01-02 06:00:47,169] INFO Client environment:os.version=10.0 (org.apache.zookeeper.ZooKeeper)
+[2025-01-02 06:00:47,169] INFO Client environment:user.name=91800 (org.apache.zookeeper.ZooKeeper)
+[2025-01-02 06:00:47,169] INFO Client environment:user.home=C:\Users\91800 (org.apache.zookeeper.ZooKeeper)
+[2025-01-02 06:00:47,169] INFO Client environment:user.dir=N:\Ph.D\Phd_MSA_app\sweet_hunt_kafka-master\kafka_2.12-2.5.0 (org.apache.zookeeper.ZooKeeper)
+[2025-01-02 06:00:47,169] INFO Client environment:os.memory.free=976MB (org.apache.zookeeper.ZooKeeper)
+[2025-01-02 06:00:47,169] INFO Client environment:os.memory.max=1024MB (org.apache.zookeeper.ZooKeeper)
+[2025-01-02 06:00:47,169] INFO Client environment:os.memory.total=1024MB (org.apache.zookeeper.ZooKeeper)
+[2025-01-02 06:00:47,173] INFO Initiating client connection, connectString=localhost:2181 sessionTimeout=18000 watcher=kafka.zookeeper.ZooKeeperClient$ZooKeeperClientWatcher$@39529185 (org.apache.zookeeper.ZooKeeper)
+[2025-01-02 06:00:47,186] INFO jute.maxbuffer value is 4194304 Bytes (org.apache.zookeeper.ClientCnxnSocket)
+[2025-01-02 06:00:47,196] INFO zookeeper.request.timeout value is 0. feature enabled= (org.apache.zookeeper.ClientCnxn)
+[2025-01-02 06:00:47,199] INFO [ZooKeeperClient Kafka server] Waiting until connected. (kafka.zookeeper.ZooKeeperClient)
+[2025-01-02 06:00:47,203] INFO Opening socket connection to server localhost/127.0.0.1:2181. Will not attempt to authenticate using SASL (unknown error) (org.apache.zookeeper.ClientCnxn)
+[2025-01-02 06:00:47,205] INFO Socket connection established, initiating session, client: /127.0.0.1:64529, server: localhost/127.0.0.1:2181 (org.apache.zookeeper.ClientCnxn)
+[2025-01-02 06:00:47,224] INFO Session establishment complete on server localhost/127.0.0.1:2181, sessionid = 0x1003138485f0000, negotiated timeout = 18000 (org.apache.zookeeper.ClientCnxn)
+[2025-01-02 06:00:47,242] INFO [ZooKeeperClient Kafka server] Connected. (kafka.zookeeper.ZooKeeperClient)
+[2025-01-02 06:00:47,533] INFO Cluster ID = sA4hryaUR_ydjBbtcvITJA (kafka.server.KafkaServer)
+[2025-01-02 06:00:47,629] INFO KafkaConfig values: 
+	advertised.host.name = null
+	advertised.listeners = null
+	advertised.port = null
+	alter.config.policy.class.name = null
+	alter.log.dirs.replication.quota.window.num = 11
+	alter.log.dirs.replication.quota.window.size.seconds = 1
+	authorizer.class.name = 
+	auto.create.topics.enable = true
+	auto.leader.rebalance.enable = true
+	background.threads = 10
+	broker.id = 0
+	broker.id.generation.enable = true
+	broker.rack = null
+	client.quota.callback.class = null
+	compression.type = producer
+	connection.failed.authentication.delay.ms = 100
+	connections.max.idle.ms = 600000
+	connections.max.reauth.ms = 0
+	control.plane.listener.name = null
+	controlled.shutdown.enable = true
+	controlled.shutdown.max.retries = 3
+	controlled.shutdown.retry.backoff.ms = 5000
+	controller.socket.timeout.ms = 30000
+	create.topic.policy.class.name = null
+	default.replication.factor = 1
+	delegation.token.expiry.check.interval.ms = 3600000
+	delegation.token.expiry.time.ms = 86400000
+	delegation.token.master.key = null
+	delegation.token.max.lifetime.ms = 604800000
+	delete.records.purgatory.purge.interval.requests = 1
+	delete.topic.enable = true
+	fetch.max.bytes = 57671680
+	fetch.purgatory.purge.interval.requests = 1000
+	group.initial.rebalance.delay.ms = 0
+	group.max.session.timeout.ms = 1800000
+	group.max.size = 2147483647
+	group.min.session.timeout.ms = 6000
+	host.name = 
+	inter.broker.listener.name = null
+	inter.broker.protocol.version = 2.5-IV0
+	kafka.metrics.polling.interval.secs = 10
+	kafka.metrics.reporters = []
+	leader.imbalance.check.interval.seconds = 300
+	leader.imbalance.per.broker.percentage = 10
+	listener.security.protocol.map = PLAINTEXT:PLAINTEXT,SSL:SSL,SASL_PLAINTEXT:SASL_PLAINTEXT,SASL_SSL:SASL_SSL
+	listeners = null
+	log.cleaner.backoff.ms = 15000
+	log.cleaner.dedupe.buffer.size = 134217728
+	log.cleaner.delete.retention.ms = 86400000
+	log.cleaner.enable = true
+	log.cleaner.io.buffer.load.factor = 0.9
+	log.cleaner.io.buffer.size = 524288
+	log.cleaner.io.max.bytes.per.second = 1.7976931348623157E308
+	log.cleaner.max.compaction.lag.ms = 9223372036854775807
+	log.cleaner.min.cleanable.ratio = 0.5
+	log.cleaner.min.compaction.lag.ms = 0
+	log.cleaner.threads = 1
+	log.cleanup.policy = [delete]
+	log.dir = /tmp/kafka-logs
+	log.dirs = /tmp/kafka-logs
+	log.flush.interval.messages = 9223372036854775807
+	log.flush.interval.ms = null
+	log.flush.offset.checkpoint.interval.ms = 60000
+	log.flush.scheduler.interval.ms = 9223372036854775807
+	log.flush.start.offset.checkpoint.interval.ms = 60000
+	log.index.interval.bytes = 4096
+	log.index.size.max.bytes = 10485760
+	log.message.downconversion.enable = true
+	log.message.format.version = 2.5-IV0
+	log.message.timestamp.difference.max.ms = 9223372036854775807
+	log.message.timestamp.type = CreateTime
+	log.preallocate = false
+	log.retention.bytes = -1
+	log.retention.check.interval.ms = 300000
+	log.retention.hours = 168
+	log.retention.minutes = null
+	log.retention.ms = null
+	log.roll.hours = 168
+	log.roll.jitter.hours = 0
+	log.roll.jitter.ms = null
+	log.roll.ms = null
+	log.segment.bytes = 1073741824
+	log.segment.delete.delay.ms = 60000
+	max.connections = 2147483647
+	max.connections.per.ip = 2147483647
+	max.connections.per.ip.overrides = 
+	max.incremental.fetch.session.cache.slots = 1000
+	message.max.bytes = 1048588
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	min.insync.replicas = 1
+	num.io.threads = 8
+	num.network.threads = 3
+	num.partitions = 1
+	num.recovery.threads.per.data.dir = 1
+	num.replica.alter.log.dirs.threads = null
+	num.replica.fetchers = 1
+	offset.metadata.max.bytes = 4096
+	offsets.commit.required.acks = -1
+	offsets.commit.timeout.ms = 5000
+	offsets.load.buffer.size = 5242880
+	offsets.retention.check.interval.ms = 600000
+	offsets.retention.minutes = 10080
+	offsets.topic.compression.codec = 0
+	offsets.topic.num.partitions = 50
+	offsets.topic.replication.factor = 1
+	offsets.topic.segment.bytes = 104857600
+	password.encoder.cipher.algorithm = AES/CBC/PKCS5Padding
+	password.encoder.iterations = 4096
+	password.encoder.key.length = 128
+	password.encoder.keyfactory.algorithm = null
+	password.encoder.old.secret = null
+	password.encoder.secret = null
+	port = 9092
+	principal.builder.class = null
+	producer.purgatory.purge.interval.requests = 1000
+	queued.max.request.bytes = -1
+	queued.max.requests = 500
+	quota.consumer.default = 9223372036854775807
+	quota.producer.default = 9223372036854775807
+	quota.window.num = 11
+	quota.window.size.seconds = 1
+	replica.fetch.backoff.ms = 1000
+	replica.fetch.max.bytes = 1048576
+	replica.fetch.min.bytes = 1
+	replica.fetch.response.max.bytes = 10485760
+	replica.fetch.wait.max.ms = 500
+	replica.high.watermark.checkpoint.interval.ms = 5000
+	replica.lag.time.max.ms = 30000
+	replica.selector.class = null
+	replica.socket.receive.buffer.bytes = 65536
+	replica.socket.timeout.ms = 30000
+	replication.quota.window.num = 11
+	replication.quota.window.size.seconds = 1
+	request.timeout.ms = 30000
+	reserved.broker.max.id = 1000
+	sasl.client.callback.handler.class = null
+	sasl.enabled.mechanisms = [GSSAPI]
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.principal.to.local.rules = [DEFAULT]
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.mechanism.inter.broker.protocol = GSSAPI
+	sasl.server.callback.handler.class = null
+	security.inter.broker.protocol = PLAINTEXT
+	security.providers = null
+	socket.receive.buffer.bytes = 102400
+	socket.request.max.bytes = 104857600
+	socket.send.buffer.bytes = 102400
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2]
+	ssl.endpoint.identification.algorithm = https
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.principal.mapping.rules = DEFAULT
+	ssl.protocol = TLSv1.2
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.abort.timed.out.transaction.cleanup.interval.ms = 10000
+	transaction.max.timeout.ms = 900000
+	transaction.remove.expired.transaction.cleanup.interval.ms = 3600000
+	transaction.state.log.load.buffer.size = 5242880
+	transaction.state.log.min.isr = 1
+	transaction.state.log.num.partitions = 50
+	transaction.state.log.replication.factor = 1
+	transaction.state.log.segment.bytes = 104857600
+	transactional.id.expiration.ms = 604800000
+	unclean.leader.election.enable = false
+	zookeeper.clientCnxnSocket = null
+	zookeeper.connect = localhost:2181
+	zookeeper.connection.timeout.ms = 18000
+	zookeeper.max.in.flight.requests = 10
+	zookeeper.session.timeout.ms = 18000
+	zookeeper.set.acl = false
+	zookeeper.ssl.cipher.suites = null
+	zookeeper.ssl.client.enable = false
+	zookeeper.ssl.crl.enable = false
+	zookeeper.ssl.enabled.protocols = null
+	zookeeper.ssl.endpoint.identification.algorithm = HTTPS
+	zookeeper.ssl.keystore.location = null
+	zookeeper.ssl.keystore.password = null
+	zookeeper.ssl.keystore.type = null
+	zookeeper.ssl.ocsp.enable = false
+	zookeeper.ssl.protocol = TLSv1.2
+	zookeeper.ssl.truststore.location = null
+	zookeeper.ssl.truststore.password = null
+	zookeeper.ssl.truststore.type = null
+	zookeeper.sync.time.ms = 2000
+ (kafka.server.KafkaConfig)
+[2025-01-02 06:00:47,648] INFO KafkaConfig values: 
+	advertised.host.name = null
+	advertised.listeners = null
+	advertised.port = null
+	alter.config.policy.class.name = null
+	alter.log.dirs.replication.quota.window.num = 11
+	alter.log.dirs.replication.quota.window.size.seconds = 1
+	authorizer.class.name = 
+	auto.create.topics.enable = true
+	auto.leader.rebalance.enable = true
+	background.threads = 10
+	broker.id = 0
+	broker.id.generation.enable = true
+	broker.rack = null
+	client.quota.callback.class = null
+	compression.type = producer
+	connection.failed.authentication.delay.ms = 100
+	connections.max.idle.ms = 600000
+	connections.max.reauth.ms = 0
+	control.plane.listener.name = null
+	controlled.shutdown.enable = true
+	controlled.shutdown.max.retries = 3
+	controlled.shutdown.retry.backoff.ms = 5000
+	controller.socket.timeout.ms = 30000
+	create.topic.policy.class.name = null
+	default.replication.factor = 1
+	delegation.token.expiry.check.interval.ms = 3600000
+	delegation.token.expiry.time.ms = 86400000
+	delegation.token.master.key = null
+	delegation.token.max.lifetime.ms = 604800000
+	delete.records.purgatory.purge.interval.requests = 1
+	delete.topic.enable = true
+	fetch.max.bytes = 57671680
+	fetch.purgatory.purge.interval.requests = 1000
+	group.initial.rebalance.delay.ms = 0
+	group.max.session.timeout.ms = 1800000
+	group.max.size = 2147483647
+	group.min.session.timeout.ms = 6000
+	host.name = 
+	inter.broker.listener.name = null
+	inter.broker.protocol.version = 2.5-IV0
+	kafka.metrics.polling.interval.secs = 10
+	kafka.metrics.reporters = []
+	leader.imbalance.check.interval.seconds = 300
+	leader.imbalance.per.broker.percentage = 10
+	listener.security.protocol.map = PLAINTEXT:PLAINTEXT,SSL:SSL,SASL_PLAINTEXT:SASL_PLAINTEXT,SASL_SSL:SASL_SSL
+	listeners = null
+	log.cleaner.backoff.ms = 15000
+	log.cleaner.dedupe.buffer.size = 134217728
+	log.cleaner.delete.retention.ms = 86400000
+	log.cleaner.enable = true
+	log.cleaner.io.buffer.load.factor = 0.9
+	log.cleaner.io.buffer.size = 524288
+	log.cleaner.io.max.bytes.per.second = 1.7976931348623157E308
+	log.cleaner.max.compaction.lag.ms = 9223372036854775807
+	log.cleaner.min.cleanable.ratio = 0.5
+	log.cleaner.min.compaction.lag.ms = 0
+	log.cleaner.threads = 1
+	log.cleanup.policy = [delete]
+	log.dir = /tmp/kafka-logs
+	log.dirs = /tmp/kafka-logs
+	log.flush.interval.messages = 9223372036854775807
+	log.flush.interval.ms = null
+	log.flush.offset.checkpoint.interval.ms = 60000
+	log.flush.scheduler.interval.ms = 9223372036854775807
+	log.flush.start.offset.checkpoint.interval.ms = 60000
+	log.index.interval.bytes = 4096
+	log.index.size.max.bytes = 10485760
+	log.message.downconversion.enable = true
+	log.message.format.version = 2.5-IV0
+	log.message.timestamp.difference.max.ms = 9223372036854775807
+	log.message.timestamp.type = CreateTime
+	log.preallocate = false
+	log.retention.bytes = -1
+	log.retention.check.interval.ms = 300000
+	log.retention.hours = 168
+	log.retention.minutes = null
+	log.retention.ms = null
+	log.roll.hours = 168
+	log.roll.jitter.hours = 0
+	log.roll.jitter.ms = null
+	log.roll.ms = null
+	log.segment.bytes = 1073741824
+	log.segment.delete.delay.ms = 60000
+	max.connections = 2147483647
+	max.connections.per.ip = 2147483647
+	max.connections.per.ip.overrides = 
+	max.incremental.fetch.session.cache.slots = 1000
+	message.max.bytes = 1048588
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	min.insync.replicas = 1
+	num.io.threads = 8
+	num.network.threads = 3
+	num.partitions = 1
+	num.recovery.threads.per.data.dir = 1
+	num.replica.alter.log.dirs.threads = null
+	num.replica.fetchers = 1
+	offset.metadata.max.bytes = 4096
+	offsets.commit.required.acks = -1
+	offsets.commit.timeout.ms = 5000
+	offsets.load.buffer.size = 5242880
+	offsets.retention.check.interval.ms = 600000
+	offsets.retention.minutes = 10080
+	offsets.topic.compression.codec = 0
+	offsets.topic.num.partitions = 50
+	offsets.topic.replication.factor = 1
+	offsets.topic.segment.bytes = 104857600
+	password.encoder.cipher.algorithm = AES/CBC/PKCS5Padding
+	password.encoder.iterations = 4096
+	password.encoder.key.length = 128
+	password.encoder.keyfactory.algorithm = null
+	password.encoder.old.secret = null
+	password.encoder.secret = null
+	port = 9092
+	principal.builder.class = null
+	producer.purgatory.purge.interval.requests = 1000
+	queued.max.request.bytes = -1
+	queued.max.requests = 500
+	quota.consumer.default = 9223372036854775807
+	quota.producer.default = 9223372036854775807
+	quota.window.num = 11
+	quota.window.size.seconds = 1
+	replica.fetch.backoff.ms = 1000
+	replica.fetch.max.bytes = 1048576
+	replica.fetch.min.bytes = 1
+	replica.fetch.response.max.bytes = 10485760
+	replica.fetch.wait.max.ms = 500
+	replica.high.watermark.checkpoint.interval.ms = 5000
+	replica.lag.time.max.ms = 30000
+	replica.selector.class = null
+	replica.socket.receive.buffer.bytes = 65536
+	replica.socket.timeout.ms = 30000
+	replication.quota.window.num = 11
+	replication.quota.window.size.seconds = 1
+	request.timeout.ms = 30000
+	reserved.broker.max.id = 1000
+	sasl.client.callback.handler.class = null
+	sasl.enabled.mechanisms = [GSSAPI]
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.principal.to.local.rules = [DEFAULT]
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.mechanism.inter.broker.protocol = GSSAPI
+	sasl.server.callback.handler.class = null
+	security.inter.broker.protocol = PLAINTEXT
+	security.providers = null
+	socket.receive.buffer.bytes = 102400
+	socket.request.max.bytes = 104857600
+	socket.send.buffer.bytes = 102400
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2]
+	ssl.endpoint.identification.algorithm = https
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.principal.mapping.rules = DEFAULT
+	ssl.protocol = TLSv1.2
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.abort.timed.out.transaction.cleanup.interval.ms = 10000
+	transaction.max.timeout.ms = 900000
+	transaction.remove.expired.transaction.cleanup.interval.ms = 3600000
+	transaction.state.log.load.buffer.size = 5242880
+	transaction.state.log.min.isr = 1
+	transaction.state.log.num.partitions = 50
+	transaction.state.log.replication.factor = 1
+	transaction.state.log.segment.bytes = 104857600
+	transactional.id.expiration.ms = 604800000
+	unclean.leader.election.enable = false
+	zookeeper.clientCnxnSocket = null
+	zookeeper.connect = localhost:2181
+	zookeeper.connection.timeout.ms = 18000
+	zookeeper.max.in.flight.requests = 10
+	zookeeper.session.timeout.ms = 18000
+	zookeeper.set.acl = false
+	zookeeper.ssl.cipher.suites = null
+	zookeeper.ssl.client.enable = false
+	zookeeper.ssl.crl.enable = false
+	zookeeper.ssl.enabled.protocols = null
+	zookeeper.ssl.endpoint.identification.algorithm = HTTPS
+	zookeeper.ssl.keystore.location = null
+	zookeeper.ssl.keystore.password = null
+	zookeeper.ssl.keystore.type = null
+	zookeeper.ssl.ocsp.enable = false
+	zookeeper.ssl.protocol = TLSv1.2
+	zookeeper.ssl.truststore.location = null
+	zookeeper.ssl.truststore.password = null
+	zookeeper.ssl.truststore.type = null
+	zookeeper.sync.time.ms = 2000
+ (kafka.server.KafkaConfig)
+[2025-01-02 06:00:47,685] INFO [ThrottledChannelReaper-Fetch]: Starting (kafka.server.ClientQuotaManager$ThrottledChannelReaper)
+[2025-01-02 06:00:47,685] INFO [ThrottledChannelReaper-Produce]: Starting (kafka.server.ClientQuotaManager$ThrottledChannelReaper)
+[2025-01-02 06:00:47,685] INFO [ThrottledChannelReaper-Request]: Starting (kafka.server.ClientQuotaManager$ThrottledChannelReaper)
+[2025-01-02 06:00:47,742] INFO Loading logs. (kafka.log.LogManager)
+[2025-01-02 06:00:47,814] INFO [Log partition=payment-request-0, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:47,816] INFO [Log partition=payment-request-0, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:47,869] INFO [ProducerStateManager partition=payment-request-0] Writing producer snapshot at offset 43 (kafka.log.ProducerStateManager)
+[2025-01-02 06:00:47,890] INFO [Log partition=payment-request-0, dir=N:\tmp\kafka-logs] Loading producer state till offset 43 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:47,891] INFO [ProducerStateManager partition=payment-request-0] Loading producer state from snapshot file 'N:\tmp\kafka-logs\payment-request-0\00000000000000000043.snapshot' (kafka.log.ProducerStateManager)
+[2025-01-02 06:00:47,904] INFO [Log partition=payment-request-0, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 43 in 125 ms (kafka.log.Log)
+[2025-01-02 06:00:47,922] INFO [Log partition=payment-response-0, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:47,922] INFO [Log partition=payment-response-0, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:47,929] INFO [ProducerStateManager partition=payment-response-0] Writing producer snapshot at offset 22 (kafka.log.ProducerStateManager)
+[2025-01-02 06:00:47,935] INFO [Log partition=payment-response-0, dir=N:\tmp\kafka-logs] Loading producer state till offset 22 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:47,936] INFO [ProducerStateManager partition=payment-response-0] Loading producer state from snapshot file 'N:\tmp\kafka-logs\payment-response-0\00000000000000000022.snapshot' (kafka.log.ProducerStateManager)
+[2025-01-02 06:00:47,938] INFO [Log partition=payment-response-0, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 22 in 21 ms (kafka.log.Log)
+[2025-01-02 06:00:47,946] INFO [Log partition=prepare-request-0, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:47,946] INFO [Log partition=prepare-request-0, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:47,957] INFO [Log partition=prepare-request-0, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:47,958] INFO [Log partition=prepare-request-0, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 16 ms (kafka.log.Log)
+[2025-01-02 06:00:47,965] INFO [Log partition=prepare-response-0, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:47,965] INFO [Log partition=prepare-response-0, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:47,972] INFO [Log partition=prepare-response-0, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:47,974] INFO [Log partition=prepare-response-0, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 12 ms (kafka.log.Log)
+[2025-01-02 06:00:47,982] INFO [Log partition=user-request-0, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:47,983] INFO [Log partition=user-request-0, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:47,990] INFO [ProducerStateManager partition=user-request-0] Writing producer snapshot at offset 37 (kafka.log.ProducerStateManager)
+[2025-01-02 06:00:47,994] INFO [Log partition=user-request-0, dir=N:\tmp\kafka-logs] Loading producer state till offset 37 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:47,996] INFO [ProducerStateManager partition=user-request-0] Loading producer state from snapshot file 'N:\tmp\kafka-logs\user-request-0\00000000000000000037.snapshot' (kafka.log.ProducerStateManager)
+[2025-01-02 06:00:47,998] INFO [Log partition=user-request-0, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 37 in 20 ms (kafka.log.Log)
+[2025-01-02 06:00:48,005] INFO [Log partition=user-response-0, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:48,005] INFO [Log partition=user-response-0, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:48,012] INFO [ProducerStateManager partition=user-response-0] Writing producer snapshot at offset 37 (kafka.log.ProducerStateManager)
+[2025-01-02 06:00:48,017] INFO [Log partition=user-response-0, dir=N:\tmp\kafka-logs] Loading producer state till offset 37 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:48,018] INFO [ProducerStateManager partition=user-response-0] Loading producer state from snapshot file 'N:\tmp\kafka-logs\user-response-0\00000000000000000037.snapshot' (kafka.log.ProducerStateManager)
+[2025-01-02 06:00:48,020] INFO [Log partition=user-response-0, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 37 in 18 ms (kafka.log.Log)
+[2025-01-02 06:00:48,027] INFO [Log partition=__consumer_offsets-0, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:48,028] INFO [Log partition=__consumer_offsets-0, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,597] INFO [ProducerStateManager partition=__consumer_offsets-0] Writing producer snapshot at offset 208674 (kafka.log.ProducerStateManager)
+[2025-01-02 06:00:49,604] INFO [Log partition=__consumer_offsets-0, dir=N:\tmp\kafka-logs] Loading producer state till offset 208674 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,605] INFO [ProducerStateManager partition=__consumer_offsets-0] Loading producer state from snapshot file 'N:\tmp\kafka-logs\__consumer_offsets-0\00000000000000208674.snapshot' (kafka.log.ProducerStateManager)
+[2025-01-02 06:00:49,607] INFO [Log partition=__consumer_offsets-0, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 208674 in 1583 ms (kafka.log.Log)
+[2025-01-02 06:00:49,612] INFO [Log partition=__consumer_offsets-1, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:49,614] INFO [Log partition=__consumer_offsets-1, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,620] INFO [Log partition=__consumer_offsets-1, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,621] INFO [Log partition=__consumer_offsets-1, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 10 ms (kafka.log.Log)
+[2025-01-02 06:00:49,628] INFO [Log partition=__consumer_offsets-10, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:49,628] INFO [Log partition=__consumer_offsets-10, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,634] INFO [Log partition=__consumer_offsets-10, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,635] INFO [Log partition=__consumer_offsets-10, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 9 ms (kafka.log.Log)
+[2025-01-02 06:00:49,644] INFO [Log partition=__consumer_offsets-11, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:49,645] INFO [Log partition=__consumer_offsets-11, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,651] INFO [Log partition=__consumer_offsets-11, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,652] INFO [Log partition=__consumer_offsets-11, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 13 ms (kafka.log.Log)
+[2025-01-02 06:00:49,660] INFO [Log partition=__consumer_offsets-12, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:49,660] INFO [Log partition=__consumer_offsets-12, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,665] INFO [Log partition=__consumer_offsets-12, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,666] INFO [Log partition=__consumer_offsets-12, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 11 ms (kafka.log.Log)
+[2025-01-02 06:00:49,671] INFO [Log partition=__consumer_offsets-13, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:49,672] INFO [Log partition=__consumer_offsets-13, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,678] INFO [Log partition=__consumer_offsets-13, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,679] INFO [Log partition=__consumer_offsets-13, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 11 ms (kafka.log.Log)
+[2025-01-02 06:00:49,685] INFO [Log partition=__consumer_offsets-14, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:49,685] INFO [Log partition=__consumer_offsets-14, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,692] INFO [Log partition=__consumer_offsets-14, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,693] INFO [Log partition=__consumer_offsets-14, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 11 ms (kafka.log.Log)
+[2025-01-02 06:00:49,699] INFO [Log partition=__consumer_offsets-15, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:49,699] INFO [Log partition=__consumer_offsets-15, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,705] INFO [Log partition=__consumer_offsets-15, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,706] INFO [Log partition=__consumer_offsets-15, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 10 ms (kafka.log.Log)
+[2025-01-02 06:00:49,712] INFO [Log partition=__consumer_offsets-16, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:49,714] INFO [Log partition=__consumer_offsets-16, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,721] INFO [Log partition=__consumer_offsets-16, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,722] INFO [Log partition=__consumer_offsets-16, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 13 ms (kafka.log.Log)
+[2025-01-02 06:00:49,730] INFO [Log partition=__consumer_offsets-17, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:49,731] INFO [Log partition=__consumer_offsets-17, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,737] INFO [Log partition=__consumer_offsets-17, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,737] INFO [Log partition=__consumer_offsets-17, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 10 ms (kafka.log.Log)
+[2025-01-02 06:00:49,743] INFO [Log partition=__consumer_offsets-18, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:49,744] INFO [Log partition=__consumer_offsets-18, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,750] INFO [Log partition=__consumer_offsets-18, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,751] INFO [Log partition=__consumer_offsets-18, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 11 ms (kafka.log.Log)
+[2025-01-02 06:00:49,758] INFO [Log partition=__consumer_offsets-19, dir=N:\tmp\kafka-logs] Recovering unflushed segment 383139 (kafka.log.Log)
+[2025-01-02 06:00:49,758] INFO [Log partition=__consumer_offsets-19, dir=N:\tmp\kafka-logs] Loading producer state till offset 383139 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,760] INFO [ProducerStateManager partition=__consumer_offsets-19] Loading producer state from snapshot file 'N:\tmp\kafka-logs\__consumer_offsets-19\00000000000000383139.snapshot' (kafka.log.ProducerStateManager)
+[2025-01-02 06:00:49,764] INFO [ProducerStateManager partition=__consumer_offsets-19] Writing producer snapshot at offset 383140 (kafka.log.ProducerStateManager)
+[2025-01-02 06:00:49,768] INFO [Log partition=__consumer_offsets-19, dir=N:\tmp\kafka-logs] Loading producer state till offset 383140 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,769] INFO [ProducerStateManager partition=__consumer_offsets-19] Loading producer state from snapshot file 'N:\tmp\kafka-logs\__consumer_offsets-19\00000000000000383140.snapshot' (kafka.log.ProducerStateManager)
+[2025-01-02 06:00:49,770] INFO [Log partition=__consumer_offsets-19, dir=N:\tmp\kafka-logs] Completed load of log with 2 segments, log start offset 0 and log end offset 383140 in 17 ms (kafka.log.Log)
+[2025-01-02 06:00:49,776] INFO [Log partition=__consumer_offsets-2, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:49,776] INFO [Log partition=__consumer_offsets-2, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,782] INFO [Log partition=__consumer_offsets-2, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,784] INFO [Log partition=__consumer_offsets-2, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 12 ms (kafka.log.Log)
+[2025-01-02 06:00:49,787] INFO [Log partition=__consumer_offsets-20, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:49,788] INFO [Log partition=__consumer_offsets-20, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,796] INFO [Log partition=__consumer_offsets-20, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,797] INFO [Log partition=__consumer_offsets-20, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 12 ms (kafka.log.Log)
+[2025-01-02 06:00:49,801] INFO [Log partition=__consumer_offsets-21, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:49,802] INFO [Log partition=__consumer_offsets-21, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,808] INFO [Log partition=__consumer_offsets-21, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,809] INFO [Log partition=__consumer_offsets-21, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 10 ms (kafka.log.Log)
+[2025-01-02 06:00:49,815] INFO [Log partition=__consumer_offsets-22, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:49,815] INFO [Log partition=__consumer_offsets-22, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,820] INFO [Log partition=__consumer_offsets-22, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,821] INFO [Log partition=__consumer_offsets-22, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 9 ms (kafka.log.Log)
+[2025-01-02 06:00:49,826] INFO [Log partition=__consumer_offsets-23, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:49,827] INFO [Log partition=__consumer_offsets-23, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,832] INFO [Log partition=__consumer_offsets-23, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,833] INFO [Log partition=__consumer_offsets-23, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 9 ms (kafka.log.Log)
+[2025-01-02 06:00:49,836] INFO [Log partition=__consumer_offsets-24, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:49,837] INFO [Log partition=__consumer_offsets-24, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,843] INFO [Log partition=__consumer_offsets-24, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,844] INFO [Log partition=__consumer_offsets-24, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 9 ms (kafka.log.Log)
+[2025-01-02 06:00:49,848] INFO [Log partition=__consumer_offsets-25, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:49,848] INFO [Log partition=__consumer_offsets-25, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,854] INFO [Log partition=__consumer_offsets-25, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,855] INFO [Log partition=__consumer_offsets-25, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 9 ms (kafka.log.Log)
+[2025-01-02 06:00:49,861] INFO [Log partition=__consumer_offsets-26, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:49,862] INFO [Log partition=__consumer_offsets-26, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,866] INFO [Log partition=__consumer_offsets-26, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,868] INFO [Log partition=__consumer_offsets-26, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 11 ms (kafka.log.Log)
+[2025-01-02 06:00:49,873] INFO [Log partition=__consumer_offsets-27, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:49,873] INFO [Log partition=__consumer_offsets-27, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,880] INFO [Log partition=__consumer_offsets-27, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,881] INFO [Log partition=__consumer_offsets-27, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 12 ms (kafka.log.Log)
+[2025-01-02 06:00:49,885] INFO [Log partition=__consumer_offsets-28, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:49,885] INFO [Log partition=__consumer_offsets-28, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,892] INFO [Log partition=__consumer_offsets-28, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,892] INFO [Log partition=__consumer_offsets-28, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 10 ms (kafka.log.Log)
+[2025-01-02 06:00:49,897] INFO [Log partition=__consumer_offsets-29, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:49,897] INFO [Log partition=__consumer_offsets-29, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,900] INFO [Log partition=__consumer_offsets-29, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,900] INFO [Log partition=__consumer_offsets-29, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 8 ms (kafka.log.Log)
+[2025-01-02 06:00:49,911] INFO [Log partition=__consumer_offsets-3, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:49,911] INFO [Log partition=__consumer_offsets-3, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,916] INFO [Log partition=__consumer_offsets-3, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:49,919] INFO [Log partition=__consumer_offsets-3, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 19 ms (kafka.log.Log)
+[2025-01-02 06:00:49,922] INFO [Log partition=__consumer_offsets-30, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:49,922] INFO [Log partition=__consumer_offsets-30, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,015] INFO [ProducerStateManager partition=__consumer_offsets-30] Writing producer snapshot at offset 203988 (kafka.log.ProducerStateManager)
+[2025-01-02 06:00:51,015] INFO [Log partition=__consumer_offsets-30, dir=N:\tmp\kafka-logs] Loading producer state till offset 203988 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,015] INFO [ProducerStateManager partition=__consumer_offsets-30] Loading producer state from snapshot file 'N:\tmp\kafka-logs\__consumer_offsets-30\00000000000000203988.snapshot' (kafka.log.ProducerStateManager)
+[2025-01-02 06:00:51,030] INFO [Log partition=__consumer_offsets-30, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 203988 in 1109 ms (kafka.log.Log)
+[2025-01-02 06:00:51,036] INFO [Log partition=__consumer_offsets-31, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:51,036] INFO [Log partition=__consumer_offsets-31, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,046] INFO [Log partition=__consumer_offsets-31, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,046] INFO [Log partition=__consumer_offsets-31, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 16 ms (kafka.log.Log)
+[2025-01-02 06:00:51,046] INFO [Log partition=__consumer_offsets-32, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:51,046] INFO [Log partition=__consumer_offsets-32, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,057] INFO [Log partition=__consumer_offsets-32, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,057] INFO [Log partition=__consumer_offsets-32, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 11 ms (kafka.log.Log)
+[2025-01-02 06:00:51,062] INFO [Log partition=__consumer_offsets-33, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:51,063] INFO [Log partition=__consumer_offsets-33, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,063] INFO [Log partition=__consumer_offsets-33, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,063] INFO [Log partition=__consumer_offsets-33, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 4 ms (kafka.log.Log)
+[2025-01-02 06:00:51,073] INFO [Log partition=__consumer_offsets-34, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:51,074] INFO [Log partition=__consumer_offsets-34, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,080] INFO [Log partition=__consumer_offsets-34, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,080] INFO [Log partition=__consumer_offsets-34, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 17 ms (kafka.log.Log)
+[2025-01-02 06:00:51,081] INFO [Log partition=__consumer_offsets-35, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:51,081] INFO [Log partition=__consumer_offsets-35, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,089] INFO [Log partition=__consumer_offsets-35, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,089] INFO [Log partition=__consumer_offsets-35, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 8 ms (kafka.log.Log)
+[2025-01-02 06:00:51,094] INFO [Log partition=__consumer_offsets-36, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:51,094] INFO [Log partition=__consumer_offsets-36, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,094] INFO [Log partition=__consumer_offsets-36, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,094] INFO [Log partition=__consumer_offsets-36, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 5 ms (kafka.log.Log)
+[2025-01-02 06:00:51,107] INFO [Log partition=__consumer_offsets-37, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:51,107] INFO [Log partition=__consumer_offsets-37, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,113] INFO [Log partition=__consumer_offsets-37, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,115] INFO [Log partition=__consumer_offsets-37, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 21 ms (kafka.log.Log)
+[2025-01-02 06:00:51,115] INFO [Log partition=__consumer_offsets-38, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:51,115] INFO [Log partition=__consumer_offsets-38, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,126] INFO [Log partition=__consumer_offsets-38, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,127] INFO [Log partition=__consumer_offsets-38, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 12 ms (kafka.log.Log)
+[2025-01-02 06:00:51,127] INFO [Log partition=__consumer_offsets-39, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:51,131] INFO [Log partition=__consumer_offsets-39, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,135] INFO [Log partition=__consumer_offsets-39, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,137] INFO [Log partition=__consumer_offsets-39, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 10 ms (kafka.log.Log)
+[2025-01-02 06:00:51,137] INFO [Log partition=__consumer_offsets-4, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:51,137] INFO [Log partition=__consumer_offsets-4, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,144] INFO [Log partition=__consumer_offsets-4, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,147] INFO [Log partition=__consumer_offsets-4, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 10 ms (kafka.log.Log)
+[2025-01-02 06:00:51,147] INFO [Log partition=__consumer_offsets-40, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:51,152] INFO [Log partition=__consumer_offsets-40, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,155] INFO [Log partition=__consumer_offsets-40, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,157] INFO [Log partition=__consumer_offsets-40, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 10 ms (kafka.log.Log)
+[2025-01-02 06:00:51,163] INFO [Log partition=__consumer_offsets-41, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:51,163] INFO [Log partition=__consumer_offsets-41, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,170] INFO [Log partition=__consumer_offsets-41, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,170] INFO [Log partition=__consumer_offsets-41, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 12 ms (kafka.log.Log)
+[2025-01-02 06:00:51,173] INFO [Log partition=__consumer_offsets-42, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:51,173] INFO [Log partition=__consumer_offsets-42, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,179] INFO [Log partition=__consumer_offsets-42, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,186] INFO [Log partition=__consumer_offsets-42, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 13 ms (kafka.log.Log)
+[2025-01-02 06:00:51,189] INFO [Log partition=__consumer_offsets-43, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:51,189] INFO [Log partition=__consumer_offsets-43, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,189] INFO [Log partition=__consumer_offsets-43, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,189] INFO [Log partition=__consumer_offsets-43, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 3 ms (kafka.log.Log)
+[2025-01-02 06:00:51,189] INFO [Log partition=__consumer_offsets-44, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:51,189] INFO [Log partition=__consumer_offsets-44, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,205] INFO [Log partition=__consumer_offsets-44, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,205] INFO [Log partition=__consumer_offsets-44, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 16 ms (kafka.log.Log)
+[2025-01-02 06:00:51,205] INFO [Log partition=__consumer_offsets-45, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:51,205] INFO [Log partition=__consumer_offsets-45, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,220] INFO [Log partition=__consumer_offsets-45, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,220] INFO [Log partition=__consumer_offsets-45, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 15 ms (kafka.log.Log)
+[2025-01-02 06:00:51,220] INFO [Log partition=__consumer_offsets-46, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:51,220] INFO [Log partition=__consumer_offsets-46, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,220] INFO [Log partition=__consumer_offsets-46, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,220] INFO [Log partition=__consumer_offsets-46, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 0 ms (kafka.log.Log)
+[2025-01-02 06:00:51,239] INFO [Log partition=__consumer_offsets-47, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:51,239] INFO [Log partition=__consumer_offsets-47, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,242] INFO [Log partition=__consumer_offsets-47, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,247] INFO [Log partition=__consumer_offsets-47, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 11 ms (kafka.log.Log)
+[2025-01-02 06:00:51,250] INFO [Log partition=__consumer_offsets-48, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:51,250] INFO [Log partition=__consumer_offsets-48, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,255] INFO [Log partition=__consumer_offsets-48, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,255] INFO [Log partition=__consumer_offsets-48, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 8 ms (kafka.log.Log)
+[2025-01-02 06:00:51,255] INFO [Log partition=__consumer_offsets-49, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:51,255] INFO [Log partition=__consumer_offsets-49, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,268] INFO [Log partition=__consumer_offsets-49, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:51,268] INFO [Log partition=__consumer_offsets-49, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 13 ms (kafka.log.Log)
+[2025-01-02 06:00:51,268] INFO [Log partition=__consumer_offsets-5, dir=N:\tmp\kafka-logs] Found file N:\tmp\kafka-logs\__consumer_offsets-5\00000000000000000000.index.swap from interrupted swap operation. (kafka.log.Log)
+[2025-01-02 06:00:51,268] INFO [Log partition=__consumer_offsets-5, dir=N:\tmp\kafka-logs] Deleting index files with suffix  for baseFile N:\tmp\kafka-logs\__consumer_offsets-5\00000000000000000000.index (kafka.log.Log)
+[2025-01-02 06:00:51,268] INFO [Log partition=__consumer_offsets-5, dir=N:\tmp\kafka-logs] Found file N:\tmp\kafka-logs\__consumer_offsets-5\00000000000000000000.log.swap from interrupted swap operation. (kafka.log.Log)
+[2025-01-02 06:00:51,268] INFO [Log partition=__consumer_offsets-5, dir=N:\tmp\kafka-logs] Deleting index files with suffix  for baseFile N:\tmp\kafka-logs\__consumer_offsets-5\00000000000000000000.log (kafka.log.Log)
+[2025-01-02 06:00:51,268] INFO [Log partition=__consumer_offsets-5, dir=N:\tmp\kafka-logs] Deleting index files with suffix .swap for baseFile N:\tmp\kafka-logs\__consumer_offsets-5\00000000000000000000.log (kafka.log.Log)
+[2025-01-02 06:00:51,287] ERROR [Log partition=__consumer_offsets-5, dir=N:\tmp\kafka-logs] Could not find offset index file corresponding to log file N:\tmp\kafka-logs\__consumer_offsets-5\00000000000000000000.log, recovering segment and rebuilding index files... (kafka.log.Log)
+[2025-01-02 06:00:51,287] INFO [Log partition=__consumer_offsets-5, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:53,307] INFO [ProducerStateManager partition=__consumer_offsets-5] Writing producer snapshot at offset 383016 (kafka.log.ProducerStateManager)
+[2025-01-02 06:00:53,309] INFO [Log partition=__consumer_offsets-5, dir=N:\tmp\kafka-logs] Recovering unflushed segment 383016 (kafka.log.Log)
+[2025-01-02 06:00:53,309] INFO [Log partition=__consumer_offsets-5, dir=N:\tmp\kafka-logs] Loading producer state till offset 383016 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:53,310] INFO [ProducerStateManager partition=__consumer_offsets-5] Loading producer state from snapshot file 'N:\tmp\kafka-logs\__consumer_offsets-5\00000000000000383016.snapshot' (kafka.log.ProducerStateManager)
+[2025-01-02 06:00:53,314] INFO [ProducerStateManager partition=__consumer_offsets-5] Writing producer snapshot at offset 383017 (kafka.log.ProducerStateManager)
+[2025-01-02 06:00:53,319] INFO [Log partition=__consumer_offsets-5, dir=N:\tmp\kafka-logs] Loading producer state till offset 383017 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:53,320] INFO [ProducerStateManager partition=__consumer_offsets-5] Loading producer state from snapshot file 'N:\tmp\kafka-logs\__consumer_offsets-5\00000000000000383017.snapshot' (kafka.log.ProducerStateManager)
+[2025-01-02 06:00:53,322] INFO [Log partition=__consumer_offsets-5, dir=N:\tmp\kafka-logs] Completed load of log with 2 segments, log start offset 0 and log end offset 383017 in 2054 ms (kafka.log.Log)
+[2025-01-02 06:00:53,327] INFO [Log partition=__consumer_offsets-6, dir=N:\tmp\kafka-logs] Recovering unflushed segment 382558 (kafka.log.Log)
+[2025-01-02 06:00:53,327] INFO [Log partition=__consumer_offsets-6, dir=N:\tmp\kafka-logs] Loading producer state till offset 382558 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:53,329] INFO [ProducerStateManager partition=__consumer_offsets-6] Loading producer state from snapshot file 'N:\tmp\kafka-logs\__consumer_offsets-6\00000000000000382558.snapshot' (kafka.log.ProducerStateManager)
+[2025-01-02 06:00:53,331] INFO [ProducerStateManager partition=__consumer_offsets-6] Writing producer snapshot at offset 382559 (kafka.log.ProducerStateManager)
+[2025-01-02 06:00:53,334] INFO [Log partition=__consumer_offsets-6, dir=N:\tmp\kafka-logs] Loading producer state till offset 382559 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:53,336] INFO [ProducerStateManager partition=__consumer_offsets-6] Loading producer state from snapshot file 'N:\tmp\kafka-logs\__consumer_offsets-6\00000000000000382559.snapshot' (kafka.log.ProducerStateManager)
+[2025-01-02 06:00:53,337] INFO [Log partition=__consumer_offsets-6, dir=N:\tmp\kafka-logs] Completed load of log with 2 segments, log start offset 0 and log end offset 382559 in 14 ms (kafka.log.Log)
+[2025-01-02 06:00:53,341] INFO [Log partition=__consumer_offsets-7, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:53,342] INFO [Log partition=__consumer_offsets-7, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:53,346] INFO [Log partition=__consumer_offsets-7, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:53,348] INFO [Log partition=__consumer_offsets-7, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 10 ms (kafka.log.Log)
+[2025-01-02 06:00:53,351] INFO [Log partition=__consumer_offsets-8, dir=N:\tmp\kafka-logs] Recovering unflushed segment 375333 (kafka.log.Log)
+[2025-01-02 06:00:53,352] INFO [Log partition=__consumer_offsets-8, dir=N:\tmp\kafka-logs] Loading producer state till offset 375333 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:53,353] INFO [ProducerStateManager partition=__consumer_offsets-8] Loading producer state from snapshot file 'N:\tmp\kafka-logs\__consumer_offsets-8\00000000000000375333.snapshot' (kafka.log.ProducerStateManager)
+[2025-01-02 06:00:53,355] INFO [ProducerStateManager partition=__consumer_offsets-8] Writing producer snapshot at offset 375334 (kafka.log.ProducerStateManager)
+[2025-01-02 06:00:53,361] INFO [Log partition=__consumer_offsets-8, dir=N:\tmp\kafka-logs] Loading producer state till offset 375334 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:53,362] INFO [ProducerStateManager partition=__consumer_offsets-8] Loading producer state from snapshot file 'N:\tmp\kafka-logs\__consumer_offsets-8\00000000000000375334.snapshot' (kafka.log.ProducerStateManager)
+[2025-01-02 06:00:53,363] INFO [Log partition=__consumer_offsets-8, dir=N:\tmp\kafka-logs] Completed load of log with 2 segments, log start offset 0 and log end offset 375334 in 15 ms (kafka.log.Log)
+[2025-01-02 06:00:53,367] INFO [Log partition=__consumer_offsets-9, dir=N:\tmp\kafka-logs] Recovering unflushed segment 0 (kafka.log.Log)
+[2025-01-02 06:00:53,368] INFO [Log partition=__consumer_offsets-9, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:53,371] INFO [Log partition=__consumer_offsets-9, dir=N:\tmp\kafka-logs] Loading producer state till offset 0 with message format version 2 (kafka.log.Log)
+[2025-01-02 06:00:53,374] INFO [Log partition=__consumer_offsets-9, dir=N:\tmp\kafka-logs] Completed load of log with 1 segments, log start offset 0 and log end offset 0 in 10 ms (kafka.log.Log)
+[2025-01-02 06:00:53,377] INFO Logs loading complete in 5635 ms. (kafka.log.LogManager)
+[2025-01-02 06:00:53,388] INFO Starting log cleanup with a period of 300000 ms. (kafka.log.LogManager)
+[2025-01-02 06:00:53,390] INFO Starting log flusher with a default period of 9223372036854775807 ms. (kafka.log.LogManager)
+[2025-01-02 06:00:53,781] INFO Awaiting socket connections on 0.0.0.0:9092. (kafka.network.Acceptor)
+[2025-01-02 06:00:53,830] INFO [SocketServer brokerId=0] Created data-plane acceptor and processors for endpoint : EndPoint(null,9092,ListenerName(PLAINTEXT),PLAINTEXT) (kafka.network.SocketServer)
+[2025-01-02 06:00:53,831] INFO [SocketServer brokerId=0] Started 1 acceptor threads for data-plane (kafka.network.SocketServer)
+[2025-01-02 06:00:53,855] INFO [ExpirationReaper-0-Produce]: Starting (kafka.server.DelayedOperationPurgatory$ExpiredOperationReaper)
+[2025-01-02 06:00:53,856] INFO [ExpirationReaper-0-Fetch]: Starting (kafka.server.DelayedOperationPurgatory$ExpiredOperationReaper)
+[2025-01-02 06:00:53,856] INFO [ExpirationReaper-0-DeleteRecords]: Starting (kafka.server.DelayedOperationPurgatory$ExpiredOperationReaper)
+[2025-01-02 06:00:53,858] INFO [ExpirationReaper-0-ElectLeader]: Starting (kafka.server.DelayedOperationPurgatory$ExpiredOperationReaper)
+[2025-01-02 06:00:53,879] INFO [LogDirFailureHandler]: Starting (kafka.server.ReplicaManager$LogDirFailureHandler)
+[2025-01-02 06:00:53,942] INFO Creating /brokers/ids/0 (is it secure? false) (kafka.zk.KafkaZkClient)
+[2025-01-02 06:00:53,966] INFO Stat of the created znode at /brokers/ids/0 is: 604,604,1735777853957,1735777853957,1,0,0,72111711840043008,178,0,604
+ (kafka.zk.KafkaZkClient)
+[2025-01-02 06:00:53,968] INFO Registered broker 0 at path /brokers/ids/0 with addresses: ArrayBuffer(EndPoint(MiNi,9092,ListenerName(PLAINTEXT),PLAINTEXT)), czxid (broker epoch): 604 (kafka.zk.KafkaZkClient)
+[2025-01-02 06:00:54,033] INFO [ExpirationReaper-0-topic]: Starting (kafka.server.DelayedOperationPurgatory$ExpiredOperationReaper)
+[2025-01-02 06:00:54,038] INFO [ExpirationReaper-0-Heartbeat]: Starting (kafka.server.DelayedOperationPurgatory$ExpiredOperationReaper)
+[2025-01-02 06:00:54,040] INFO [ExpirationReaper-0-Rebalance]: Starting (kafka.server.DelayedOperationPurgatory$ExpiredOperationReaper)
+[2025-01-02 06:00:54,087] INFO [GroupCoordinator 0]: Starting up. (kafka.coordinator.group.GroupCoordinator)
+[2025-01-02 06:00:54,090] INFO [GroupCoordinator 0]: Startup complete. (kafka.coordinator.group.GroupCoordinator)
+[2025-01-02 06:00:54,098] INFO [GroupMetadataManager brokerId=0] Removed 0 expired offsets in 7 milliseconds. (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,112] INFO [ProducerId Manager 0]: Acquired new producerId block (brokerId:0,blockStartProducerId:17000,blockEndProducerId:17999) by writing to Zk with path version 18 (kafka.coordinator.transaction.ProducerIdManager)
+[2025-01-02 06:00:54,148] INFO [TransactionCoordinator id=0] Starting up. (kafka.coordinator.transaction.TransactionCoordinator)
+[2025-01-02 06:00:54,150] INFO [Transaction Marker Channel Manager 0]: Starting (kafka.coordinator.transaction.TransactionMarkerChannelManager)
+[2025-01-02 06:00:54,151] INFO [TransactionCoordinator id=0] Startup complete. (kafka.coordinator.transaction.TransactionCoordinator)
+[2025-01-02 06:00:54,196] INFO [ExpirationReaper-0-AlterAcls]: Starting (kafka.server.DelayedOperationPurgatory$ExpiredOperationReaper)
+[2025-01-02 06:00:54,241] INFO [/config/changes-event-process-thread]: Starting (kafka.common.ZkNodeChangeNotificationListener$ChangeEventProcessThread)
+[2025-01-02 06:00:54,280] INFO [SocketServer brokerId=0] Started data-plane processors for 1 acceptors (kafka.network.SocketServer)
+[2025-01-02 06:00:54,286] INFO Kafka version: 2.5.0 (org.apache.kafka.common.utils.AppInfoParser)
+[2025-01-02 06:00:54,287] INFO Kafka commitId: 66563e712b0b9f84 (org.apache.kafka.common.utils.AppInfoParser)
+[2025-01-02 06:00:54,287] INFO Kafka startTimeMs: 1735777854281 (org.apache.kafka.common.utils.AppInfoParser)
+[2025-01-02 06:00:54,288] INFO [KafkaServer id=0] started (kafka.server.KafkaServer)
+[2025-01-02 06:00:54,355] ERROR Failed to clean up log for __consumer_offsets-5 in dir N:\tmp\kafka-logs due to IOException (kafka.server.LogDirFailureChannel)
+java.nio.file.FileSystemException: N:\tmp\kafka-logs\__consumer_offsets-5\00000000000000000000.timeindex.cleaned -> N:\tmp\kafka-logs\__consumer_offsets-5\00000000000000000000.timeindex.swap: The process cannot access the file because it is being used by another process.
+
+	at sun.nio.fs.WindowsException.translateToIOException(Unknown Source)
+	at sun.nio.fs.WindowsException.rethrowAsIOException(Unknown Source)
+	at sun.nio.fs.WindowsFileCopy.move(Unknown Source)
+	at sun.nio.fs.WindowsFileSystemProvider.move(Unknown Source)
+	at java.nio.file.Files.move(Unknown Source)
+	at org.apache.kafka.common.utils.Utils.atomicMoveWithFallback(Utils.java:834)
+	at kafka.log.AbstractIndex.renameTo(AbstractIndex.scala:207)
+	at kafka.log.LogSegment.changeFileSuffixes(LogSegment.scala:497)
+	at kafka.log.Log.$anonfun$replaceSegments$4(Log.scala:2269)
+	at kafka.log.Log.$anonfun$replaceSegments$4$adapted(Log.scala:2269)
+	at scala.collection.immutable.List.foreach(List.scala:392)
+	at kafka.log.Log.replaceSegments(Log.scala:2269)
+	at kafka.log.Cleaner.cleanSegments(LogCleaner.scala:594)
+	at kafka.log.Cleaner.$anonfun$doClean$6(LogCleaner.scala:519)
+	at kafka.log.Cleaner.doClean(LogCleaner.scala:518)
+	at kafka.log.Cleaner.clean(LogCleaner.scala:492)
+	at kafka.log.LogCleaner$CleanerThread.cleanLog(LogCleaner.scala:361)
+	at kafka.log.LogCleaner$CleanerThread.cleanFilthiestLog(LogCleaner.scala:334)
+	at kafka.log.LogCleaner$CleanerThread.tryCleanFilthiestLog(LogCleaner.scala:314)
+	at kafka.log.LogCleaner$CleanerThread.doWork(LogCleaner.scala:303)
+	at kafka.utils.ShutdownableThread.run(ShutdownableThread.scala:96)
+	Suppressed: java.nio.file.FileSystemException: N:\tmp\kafka-logs\__consumer_offsets-5\00000000000000000000.timeindex.cleaned -> N:\tmp\kafka-logs\__consumer_offsets-5\00000000000000000000.timeindex.swap: The process cannot access the file because it is being used by another process.
+
+		at sun.nio.fs.WindowsException.translateToIOException(Unknown Source)
+		at sun.nio.fs.WindowsException.rethrowAsIOException(Unknown Source)
+		at sun.nio.fs.WindowsFileCopy.move(Unknown Source)
+		at sun.nio.fs.WindowsFileSystemProvider.move(Unknown Source)
+		at java.nio.file.Files.move(Unknown Source)
+		at org.apache.kafka.common.utils.Utils.atomicMoveWithFallback(Utils.java:831)
+		... 15 more
+[2025-01-02 06:00:54,359] WARN [ReplicaManager broker=0] Stopping serving replicas in dir N:\tmp\kafka-logs (kafka.server.ReplicaManager)
+[2025-01-02 06:00:54,404] INFO [ReplicaFetcherManager on broker 0] Removed fetcher for partitions Set(__consumer_offsets-22, __consumer_offsets-30, __consumer_offsets-8, payment-request-0, __consumer_offsets-21, __consumer_offsets-4, __consumer_offsets-27, __consumer_offsets-7, user-response-0, __consumer_offsets-9, __consumer_offsets-46, __consumer_offsets-25, __consumer_offsets-35, __consumer_offsets-41, __consumer_offsets-33, __consumer_offsets-23, __consumer_offsets-49, prepare-request-0, __consumer_offsets-47, __consumer_offsets-16, __consumer_offsets-28, prepare-response-0, __consumer_offsets-31, __consumer_offsets-36, __consumer_offsets-42, __consumer_offsets-3, __consumer_offsets-18, __consumer_offsets-37, __consumer_offsets-15, __consumer_offsets-24, __consumer_offsets-38, __consumer_offsets-17, __consumer_offsets-48, __consumer_offsets-19, __consumer_offsets-11, user-request-0, __consumer_offsets-13, __consumer_offsets-2, __consumer_offsets-43, __consumer_offsets-6, __consumer_offsets-14, payment-response-0, __consumer_offsets-20, __consumer_offsets-0, __consumer_offsets-44, __consumer_offsets-39, __consumer_offsets-12, __consumer_offsets-45, __consumer_offsets-1, __consumer_offsets-5, __consumer_offsets-26, __consumer_offsets-29, __consumer_offsets-34, __consumer_offsets-10, __consumer_offsets-32, __consumer_offsets-40) (kafka.server.ReplicaFetcherManager)
+[2025-01-02 06:00:54,418] INFO [Partition __consumer_offsets-0 broker=0] Log loaded for partition __consumer_offsets-0 with initial high watermark 208674 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,422] INFO [Partition __consumer_offsets-0 broker=0] __consumer_offsets-0 starts at leader epoch 0 from offset 208674 with high watermark 208674. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,432] INFO [Partition __consumer_offsets-29 broker=0] Log loaded for partition __consumer_offsets-29 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,432] INFO [Partition __consumer_offsets-29 broker=0] __consumer_offsets-29 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,440] INFO [Partition __consumer_offsets-48 broker=0] Log loaded for partition __consumer_offsets-48 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,440] INFO [Partition __consumer_offsets-48 broker=0] __consumer_offsets-48 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,445] INFO [Partition __consumer_offsets-10 broker=0] Log loaded for partition __consumer_offsets-10 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,445] INFO [Partition __consumer_offsets-10 broker=0] __consumer_offsets-10 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,449] INFO [Partition __consumer_offsets-45 broker=0] Log loaded for partition __consumer_offsets-45 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,450] INFO [Partition __consumer_offsets-45 broker=0] __consumer_offsets-45 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,454] INFO [Partition user-response-0 broker=0] Log loaded for partition user-response-0 with initial high watermark 37 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,454] INFO [Partition user-response-0 broker=0] user-response-0 starts at leader epoch 0 from offset 37 with high watermark 37. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,457] INFO [Partition payment-request-0 broker=0] Log loaded for partition payment-request-0 with initial high watermark 43 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,457] INFO [Partition payment-request-0 broker=0] payment-request-0 starts at leader epoch 0 from offset 43 with high watermark 43. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,460] INFO [Partition __consumer_offsets-26 broker=0] Log loaded for partition __consumer_offsets-26 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,461] INFO [Partition __consumer_offsets-26 broker=0] __consumer_offsets-26 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,465] INFO [Partition __consumer_offsets-7 broker=0] Log loaded for partition __consumer_offsets-7 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,465] INFO [Partition __consumer_offsets-7 broker=0] __consumer_offsets-7 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,471] INFO [Partition __consumer_offsets-42 broker=0] Log loaded for partition __consumer_offsets-42 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,471] INFO [Partition __consumer_offsets-42 broker=0] __consumer_offsets-42 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,484] INFO [Partition user-request-0 broker=0] Log loaded for partition user-request-0 with initial high watermark 37 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,484] INFO [Partition user-request-0 broker=0] user-request-0 starts at leader epoch 0 from offset 37 with high watermark 37. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,486] INFO [Partition __consumer_offsets-4 broker=0] Log loaded for partition __consumer_offsets-4 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,486] INFO [Partition __consumer_offsets-4 broker=0] __consumer_offsets-4 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,493] INFO [Partition __consumer_offsets-23 broker=0] Log loaded for partition __consumer_offsets-23 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,493] INFO [Partition __consumer_offsets-23 broker=0] __consumer_offsets-23 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,497] INFO [Partition __consumer_offsets-1 broker=0] Log loaded for partition __consumer_offsets-1 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,498] INFO [Partition __consumer_offsets-1 broker=0] __consumer_offsets-1 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,502] INFO [Partition __consumer_offsets-39 broker=0] Log loaded for partition __consumer_offsets-39 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,503] INFO [Partition __consumer_offsets-39 broker=0] __consumer_offsets-39 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,507] INFO [Partition __consumer_offsets-20 broker=0] Log loaded for partition __consumer_offsets-20 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,507] INFO [Partition __consumer_offsets-20 broker=0] __consumer_offsets-20 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,512] INFO [Partition __consumer_offsets-17 broker=0] Log loaded for partition __consumer_offsets-17 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,513] INFO [Partition __consumer_offsets-17 broker=0] __consumer_offsets-17 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,518] INFO [Partition prepare-response-0 broker=0] Log loaded for partition prepare-response-0 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,518] INFO [Partition prepare-response-0 broker=0] prepare-response-0 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,522] INFO [Partition __consumer_offsets-36 broker=0] Log loaded for partition __consumer_offsets-36 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,522] INFO [Partition __consumer_offsets-36 broker=0] __consumer_offsets-36 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,527] INFO [Partition __consumer_offsets-14 broker=0] Log loaded for partition __consumer_offsets-14 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,527] INFO [Partition __consumer_offsets-14 broker=0] __consumer_offsets-14 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,532] INFO [Partition prepare-request-0 broker=0] Log loaded for partition prepare-request-0 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,532] INFO [Partition prepare-request-0 broker=0] prepare-request-0 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,537] INFO [Partition __consumer_offsets-33 broker=0] Log loaded for partition __consumer_offsets-33 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,537] INFO [Partition __consumer_offsets-33 broker=0] __consumer_offsets-33 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,541] INFO [Partition __consumer_offsets-49 broker=0] Log loaded for partition __consumer_offsets-49 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,541] INFO [Partition __consumer_offsets-49 broker=0] __consumer_offsets-49 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,546] INFO [Partition __consumer_offsets-11 broker=0] Log loaded for partition __consumer_offsets-11 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,547] INFO [Partition __consumer_offsets-11 broker=0] __consumer_offsets-11 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,551] INFO [Partition __consumer_offsets-30 broker=0] Log loaded for partition __consumer_offsets-30 with initial high watermark 203988 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,551] INFO [Partition __consumer_offsets-30 broker=0] __consumer_offsets-30 starts at leader epoch 0 from offset 203988 with high watermark 203988. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,553] INFO [Partition __consumer_offsets-46 broker=0] Log loaded for partition __consumer_offsets-46 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,553] INFO [Partition __consumer_offsets-46 broker=0] __consumer_offsets-46 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,558] INFO [Partition __consumer_offsets-27 broker=0] Log loaded for partition __consumer_offsets-27 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,558] INFO [Partition __consumer_offsets-27 broker=0] __consumer_offsets-27 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,563] INFO [Partition __consumer_offsets-8 broker=0] Log loaded for partition __consumer_offsets-8 with initial high watermark 375334 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,563] INFO [Partition __consumer_offsets-8 broker=0] __consumer_offsets-8 starts at leader epoch 0 from offset 375334 with high watermark 375334. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,566] INFO [Partition payment-response-0 broker=0] Log loaded for partition payment-response-0 with initial high watermark 22 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,566] INFO [Partition payment-response-0 broker=0] payment-response-0 starts at leader epoch 0 from offset 22 with high watermark 22. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,569] INFO [Partition __consumer_offsets-24 broker=0] Log loaded for partition __consumer_offsets-24 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,569] INFO [Partition __consumer_offsets-24 broker=0] __consumer_offsets-24 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,573] INFO [Partition __consumer_offsets-43 broker=0] Log loaded for partition __consumer_offsets-43 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,573] INFO [Partition __consumer_offsets-43 broker=0] __consumer_offsets-43 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,578] INFO [Partition __consumer_offsets-5 broker=0] Log loaded for partition __consumer_offsets-5 with initial high watermark 383017 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,579] INFO [Partition __consumer_offsets-5 broker=0] __consumer_offsets-5 starts at leader epoch 0 from offset 383017 with high watermark 383017. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,581] INFO [Partition __consumer_offsets-21 broker=0] Log loaded for partition __consumer_offsets-21 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,581] INFO [Partition __consumer_offsets-21 broker=0] __consumer_offsets-21 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,585] INFO [Partition __consumer_offsets-40 broker=0] Log loaded for partition __consumer_offsets-40 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,586] INFO [Partition __consumer_offsets-40 broker=0] __consumer_offsets-40 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,591] INFO [Partition __consumer_offsets-2 broker=0] Log loaded for partition __consumer_offsets-2 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,591] INFO [Partition __consumer_offsets-2 broker=0] __consumer_offsets-2 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,599] INFO [Partition __consumer_offsets-37 broker=0] Log loaded for partition __consumer_offsets-37 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,599] INFO [Partition __consumer_offsets-37 broker=0] __consumer_offsets-37 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,604] INFO [Partition __consumer_offsets-18 broker=0] Log loaded for partition __consumer_offsets-18 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,604] INFO [Partition __consumer_offsets-18 broker=0] __consumer_offsets-18 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,608] INFO [Partition __consumer_offsets-34 broker=0] Log loaded for partition __consumer_offsets-34 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,608] INFO [Partition __consumer_offsets-34 broker=0] __consumer_offsets-34 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,613] INFO [Partition __consumer_offsets-15 broker=0] Log loaded for partition __consumer_offsets-15 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,613] INFO [Partition __consumer_offsets-15 broker=0] __consumer_offsets-15 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,618] INFO [Partition __consumer_offsets-12 broker=0] Log loaded for partition __consumer_offsets-12 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,618] INFO [Partition __consumer_offsets-12 broker=0] __consumer_offsets-12 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,623] INFO [Partition __consumer_offsets-31 broker=0] Log loaded for partition __consumer_offsets-31 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,623] INFO [Partition __consumer_offsets-31 broker=0] __consumer_offsets-31 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,628] INFO [Partition __consumer_offsets-9 broker=0] Log loaded for partition __consumer_offsets-9 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,628] INFO [Partition __consumer_offsets-9 broker=0] __consumer_offsets-9 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,631] ERROR Failed to clean up log for __consumer_offsets-5 in dir N:\tmp\kafka-logs due to IOException (kafka.server.LogDirFailureChannel)
+java.nio.file.FileSystemException: N:\tmp\kafka-logs\__consumer_offsets-5\00000000000000000000.timeindex.cleaned: The process cannot access the file because it is being used by another process.
+
+	at sun.nio.fs.WindowsException.translateToIOException(Unknown Source)
+	at sun.nio.fs.WindowsException.rethrowAsIOException(Unknown Source)
+	at sun.nio.fs.WindowsException.rethrowAsIOException(Unknown Source)
+	at sun.nio.fs.WindowsFileSystemProvider.implDelete(Unknown Source)
+	at sun.nio.fs.AbstractFileSystemProvider.deleteIfExists(Unknown Source)
+	at java.nio.file.Files.deleteIfExists(Unknown Source)
+	at kafka.log.Log$.deleteFileIfExists(Log.scala:2546)
+	at kafka.log.LogSegment$.deleteIfExists(LogSegment.scala:669)
+	at kafka.log.LogCleaner$.createNewCleanedSegment(LogCleaner.scala:435)
+	at kafka.log.Cleaner.cleanSegments(LogCleaner.scala:547)
+	at kafka.log.Cleaner.$anonfun$doClean$6(LogCleaner.scala:519)
+	at kafka.log.Cleaner.doClean(LogCleaner.scala:518)
+	at kafka.log.Cleaner.clean(LogCleaner.scala:492)
+	at kafka.log.LogCleaner$CleanerThread.cleanLog(LogCleaner.scala:361)
+	at kafka.log.LogCleaner$CleanerThread.cleanFilthiestLog(LogCleaner.scala:334)
+	at kafka.log.LogCleaner$CleanerThread.tryCleanFilthiestLog(LogCleaner.scala:314)
+	at kafka.log.LogCleaner$CleanerThread.doWork(LogCleaner.scala:303)
+	at kafka.utils.ShutdownableThread.run(ShutdownableThread.scala:96)
+[2025-01-02 06:00:54,632] INFO [Partition __consumer_offsets-47 broker=0] Log loaded for partition __consumer_offsets-47 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,633] INFO [Partition __consumer_offsets-47 broker=0] __consumer_offsets-47 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,638] INFO [Partition __consumer_offsets-19 broker=0] Log loaded for partition __consumer_offsets-19 with initial high watermark 383140 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,638] INFO [Partition __consumer_offsets-19 broker=0] __consumer_offsets-19 starts at leader epoch 0 from offset 383140 with high watermark 383140. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,640] INFO [Partition __consumer_offsets-28 broker=0] Log loaded for partition __consumer_offsets-28 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,640] INFO [Partition __consumer_offsets-28 broker=0] __consumer_offsets-28 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,648] INFO [Partition __consumer_offsets-38 broker=0] Log loaded for partition __consumer_offsets-38 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,649] INFO [Partition __consumer_offsets-38 broker=0] __consumer_offsets-38 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,658] INFO [Partition __consumer_offsets-35 broker=0] Log loaded for partition __consumer_offsets-35 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,658] INFO [Partition __consumer_offsets-35 broker=0] __consumer_offsets-35 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,663] INFO [Partition __consumer_offsets-6 broker=0] Log loaded for partition __consumer_offsets-6 with initial high watermark 382559 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,663] INFO [Partition __consumer_offsets-6 broker=0] __consumer_offsets-6 starts at leader epoch 0 from offset 382559 with high watermark 382559. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,666] INFO [Partition __consumer_offsets-44 broker=0] Log loaded for partition __consumer_offsets-44 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,666] INFO [Partition __consumer_offsets-44 broker=0] __consumer_offsets-44 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,671] INFO [Partition __consumer_offsets-25 broker=0] Log loaded for partition __consumer_offsets-25 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,672] INFO [Partition __consumer_offsets-25 broker=0] __consumer_offsets-25 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,676] INFO [Partition __consumer_offsets-16 broker=0] Log loaded for partition __consumer_offsets-16 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,676] INFO [Partition __consumer_offsets-16 broker=0] __consumer_offsets-16 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,681] INFO [Partition __consumer_offsets-22 broker=0] Log loaded for partition __consumer_offsets-22 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,682] INFO [Partition __consumer_offsets-22 broker=0] __consumer_offsets-22 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,686] INFO [Partition __consumer_offsets-41 broker=0] Log loaded for partition __consumer_offsets-41 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,686] INFO [Partition __consumer_offsets-41 broker=0] __consumer_offsets-41 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,690] INFO [Partition __consumer_offsets-32 broker=0] Log loaded for partition __consumer_offsets-32 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,691] INFO [Partition __consumer_offsets-32 broker=0] __consumer_offsets-32 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,695] INFO [Partition __consumer_offsets-3 broker=0] Log loaded for partition __consumer_offsets-3 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,696] INFO [Partition __consumer_offsets-3 broker=0] __consumer_offsets-3 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,701] INFO [Partition __consumer_offsets-13 broker=0] Log loaded for partition __consumer_offsets-13 with initial high watermark 0 (kafka.cluster.Partition)
+[2025-01-02 06:00:54,701] INFO [Partition __consumer_offsets-13 broker=0] __consumer_offsets-13 starts at leader epoch 0 from offset 0 with high watermark 0. Previous leader epoch was -1. (kafka.cluster.Partition)
+[2025-01-02 06:00:54,718] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-22 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,719] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-25 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,720] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-28 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,720] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-31 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,720] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-34 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,720] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-37 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,720] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-40 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,720] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-43 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,720] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-46 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,720] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-49 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,720] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-41 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,722] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-44 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,722] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-47 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,724] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-1 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,724] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-4 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,724] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-7 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,724] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-10 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,724] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-13 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,725] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-16 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,725] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-19 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,725] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-2 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,725] INFO [GroupMetadataManager brokerId=0] Finished loading offsets and group metadata from __consumer_offsets-22 in 6 milliseconds. (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,725] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-5 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,726] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-8 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,726] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-11 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,726] INFO [GroupMetadataManager brokerId=0] Finished loading offsets and group metadata from __consumer_offsets-25 in 0 milliseconds. (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,726] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-14 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,726] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-17 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,726] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-20 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,726] INFO [GroupMetadataManager brokerId=0] Finished loading offsets and group metadata from __consumer_offsets-28 in 0 milliseconds. (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,726] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-23 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,726] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-26 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,726] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-29 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,726] INFO [GroupMetadataManager brokerId=0] Finished loading offsets and group metadata from __consumer_offsets-31 in 0 milliseconds. (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,727] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-38 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,727] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-35 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,727] INFO [GroupMetadataManager brokerId=0] Finished loading offsets and group metadata from __consumer_offsets-34 in 0 milliseconds. (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,727] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-32 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,727] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-0 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,727] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-6 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,727] INFO [GroupMetadataManager brokerId=0] Finished loading offsets and group metadata from __consumer_offsets-37 in 0 milliseconds. (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,727] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-9 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,727] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-12 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,727] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-15 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,727] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-18 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,727] INFO [GroupMetadataManager brokerId=0] Finished loading offsets and group metadata from __consumer_offsets-40 in 0 milliseconds. (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,727] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-21 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,729] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-24 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,729] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-27 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,729] INFO [GroupMetadataManager brokerId=0] Finished loading offsets and group metadata from __consumer_offsets-43 in 0 milliseconds. (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,729] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-30 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,729] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-33 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,729] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-36 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,729] INFO [GroupMetadataManager brokerId=0] Finished loading offsets and group metadata from __consumer_offsets-46 in 0 milliseconds. (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,729] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-39 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,730] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-42 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,730] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-45 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,730] INFO [GroupMetadataManager brokerId=0] Finished loading offsets and group metadata from __consumer_offsets-49 in 1 milliseconds. (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,730] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-48 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,730] INFO [GroupMetadataManager brokerId=0] Scheduling loading of offsets and group metadata from __consumer_offsets-3 (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,730] INFO [GroupMetadataManager brokerId=0] Finished loading offsets and group metadata from __consumer_offsets-41 in 0 milliseconds. (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,730] INFO [GroupMetadataManager brokerId=0] Finished loading offsets and group metadata from __consumer_offsets-44 in 0 milliseconds. (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,731] INFO [GroupMetadataManager brokerId=0] Finished loading offsets and group metadata from __consumer_offsets-47 in 1 milliseconds. (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,731] INFO [GroupMetadataManager brokerId=0] Finished loading offsets and group metadata from __consumer_offsets-1 in 0 milliseconds. (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,732] INFO [GroupMetadataManager brokerId=0] Finished loading offsets and group metadata from __consumer_offsets-4 in 1 milliseconds. (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,732] INFO [GroupMetadataManager brokerId=0] Finished loading offsets and group metadata from __consumer_offsets-7 in 0 milliseconds. (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,733] INFO [GroupMetadataManager brokerId=0] Finished loading offsets and group metadata from __consumer_offsets-10 in 0 milliseconds. (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,734] INFO [GroupMetadataManager brokerId=0] Finished loading offsets and group metadata from __consumer_offsets-13 in 1 milliseconds. (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,734] INFO [ReplicaFetcherManager on broker 0] Removed fetcher for partitions Set(__consumer_offsets-22, __consumer_offsets-30, __consumer_offsets-8, payment-request-0, __consumer_offsets-21, __consumer_offsets-4, __consumer_offsets-27, __consumer_offsets-7, user-response-0, __consumer_offsets-9, __consumer_offsets-46, __consumer_offsets-25, __consumer_offsets-35, __consumer_offsets-41, __consumer_offsets-33, __consumer_offsets-23, __consumer_offsets-49, prepare-request-0, __consumer_offsets-47, __consumer_offsets-16, __consumer_offsets-28, prepare-response-0, __consumer_offsets-31, __consumer_offsets-36, __consumer_offsets-42, __consumer_offsets-3, __consumer_offsets-18, __consumer_offsets-37, __consumer_offsets-15, __consumer_offsets-24, __consumer_offsets-38, __consumer_offsets-17, __consumer_offsets-48, __consumer_offsets-19, __consumer_offsets-11, user-request-0, __consumer_offsets-13, __consumer_offsets-2, __consumer_offsets-43, __consumer_offsets-6, __consumer_offsets-14, payment-response-0, __consumer_offsets-20, __consumer_offsets-0, __consumer_offsets-44, __consumer_offsets-39, __consumer_offsets-12, __consumer_offsets-45, __consumer_offsets-1, __consumer_offsets-5, __consumer_offsets-26, __consumer_offsets-29, __consumer_offsets-34, __consumer_offsets-10, __consumer_offsets-32, __consumer_offsets-40) (kafka.server.ReplicaFetcherManager)
+[2025-01-02 06:00:54,734] INFO [GroupMetadataManager brokerId=0] Finished loading offsets and group metadata from __consumer_offsets-16 in 0 milliseconds. (kafka.coordinator.group.GroupMetadataManager)
+[2025-01-02 06:00:54,735] INFO [ReplicaAlterLogDirsManager on broker 0] Removed fetcher for partitions Set(__consumer_offsets-22, __consumer_offsets-30, __consumer_offsets-8, payment-request-0, __consumer_offsets-21, __consumer_offsets-4, __consumer_offsets-27, __consumer_offsets-7, user-response-0, __consumer_offsets-9, __consumer_offsets-46, __consumer_offsets-25, __consumer_offsets-35, __consumer_offsets-41, __consumer_offsets-33, __consumer_offsets-23, __consumer_offsets-49, prepare-request-0, __consumer_offsets-47, __consumer_offsets-16, __consumer_offsets-28, prepare-response-0, __consumer_offsets-31, __consumer_offsets-36, __consumer_offsets-42, __consumer_offsets-3, __consumer_offsets-18, __consumer_offsets-37, __consumer_offsets-15, __consumer_offsets-24, __consumer_offsets-38, __consumer_offsets-17, __consumer_offsets-48, __consumer_offsets-19, __consumer_offsets-11, user-request-0, __consumer_offsets-13, __consumer_offsets-2, __consumer_offsets-43, __consumer_offsets-6, __consumer_offsets-14, payment-response-0, __consumer_offsets-20, __consumer_offsets-0, __consumer_offsets-44, __consumer_offsets-39, __consumer_offsets-12, __consumer_offsets-45, __consumer_offsets-1, __consumer_offsets-5, __consumer_offsets-26, __consumer_offsets-29, __consumer_offsets-34, __consumer_offsets-10, __consumer_offsets-32, __consumer_offsets-40) (kafka.server.ReplicaAlterLogDirsManager)
+[2025-01-02 06:00:54,757] INFO Static member MemberMetadata(memberId=prepareRequestListener-2eb5481e-fb2f-48d3-bc92-b5e4e460f48b, groupInstanceId=Some(null), clientId=prepareRequestListener, clientHost=/192.168.29.145, sessionTimeoutMs=30000, rebalanceTimeoutMs=30000, supportedProtocols=List(range), ).groupInstanceId of group prepareRequestGroup loaded with member id prepareRequestListener-2eb5481e-fb2f-48d3-bc92-b5e4e460f48b at generation 1. (kafka.coordinator.group.GroupMetadata$)
+[2025-01-02 06:00:54,765] WARN [ReplicaManager broker=0] Broker 0 stopped fetcher for partitions __consumer_offsets-22,__consumer_offsets-30,__consumer_offsets-8,payment-request-0,__consumer_offsets-21,__consumer_offsets-4,__consumer_offsets-27,__consumer_offsets-7,user-response-0,__consumer_offsets-9,__consumer_offsets-46,__consumer_offsets-25,__consumer_offsets-35,__consumer_offsets-41,__consumer_offsets-33,__consumer_offsets-23,__consumer_offsets-49,prepare-request-0,__consumer_offsets-47,__consumer_offsets-16,__consumer_offsets-28,prepare-response-0,__consumer_offsets-31,__consumer_offsets-36,__consumer_offsets-42,__consumer_offsets-3,__consumer_offsets-18,__consumer_offsets-37,__consumer_offsets-15,__consumer_offsets-24,__consumer_offsets-38,__consumer_offsets-17,__consumer_offsets-48,__consumer_offsets-19,__consumer_offsets-11,user-request-0,__consumer_offsets-13,__consumer_offsets-2,__consumer_offsets-43,__consumer_offsets-6,__consumer_offsets-14,payment-response-0,__consumer_offsets-20,__consumer_offsets-0,__consumer_offsets-44,__consumer_offsets-39,__consumer_offsets-12,__consumer_offsets-45,__consumer_offsets-1,__consumer_offsets-5,__consumer_offsets-26,__consumer_offsets-29,__consumer_offsets-34,__consumer_offsets-10,__consumer_offsets-32,__consumer_offsets-40 and stopped moving logs for partitions  because they are in the failed log directory N:\tmp\kafka-logs. (kafka.server.ReplicaManager)
+[2025-01-02 06:00:54,766] WARN Stopping serving logs in dir N:\tmp\kafka-logs (kafka.log.LogManager)
+[2025-01-02 06:00:54,770] ERROR Shutdown broker because all log dirs in N:\tmp\kafka-logs have failed (kafka.log.LogManager)
+[2025-01-02 06:00:55,261] WARN Exception causing close of session 0x1003138485f0000: An existing connection was forcibly closed by the remote host (org.apache.zookeeper.server.NIOServerCnxn)
+[2025-01-02 06:01:13,102] INFO Expiring session 0x1003138485f0000, timeout of 18000ms exceeded (org.apache.zookeeper.server.ZooKeeperServer)

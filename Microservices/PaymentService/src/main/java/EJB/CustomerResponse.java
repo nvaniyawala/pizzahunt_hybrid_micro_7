@@ -45,5 +45,6 @@ public class CustomerResponse implements KafkaListener {
         LOGGER.log(Level.INFO, userResponseKey);
         holder.getCustomerResponseFutureKey().complete(userResponseKey);
         holder.getCustomerResponseFutureValue().complete(userResponseValue);
+        LOGGER.log(Level.INFO, "Customer Response future key Complete....");
     }
 }

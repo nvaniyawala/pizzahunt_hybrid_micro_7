@@ -1,13 +1,30 @@
 1. Start Kafka,
 	i. First start zookeeper with the bellow command(Git bash): cd into kafka:
 		bin/zookeeper-server-start.sh config/zookeeper.properties
+(alternatively you can also run RunZookeeper.bat)
+
 	ii. Next start kafka cluster in the kafka folder(Git bash):
 		bin/kafka-server-start.sh config/server.properties
+(alternatively you can also run startkafkacluster.bat)
+
+
 2. Start pizzadb, if localy, use k8s' port-forward command:
 	kubectl port-forward svc/pizzadb 3306:3306
-3. Start the runkafka.bat command
+3. Run runservices.bat to deploy microservices on payara micro
 4. Start the front end using:
 	npm run dev
+(alternatively run sweethunt.bat in frontend folder)
 
+=====================================================================
+steps to create kafka topics
+=====================================================================
 
- bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic payment-request
+bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic payment-request
+
+bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic payment-response
+
+bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic user-request
+
+bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic user-response
+
+you can create prepare-request, prepare-response if needed

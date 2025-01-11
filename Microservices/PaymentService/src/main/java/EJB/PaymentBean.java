@@ -11,6 +11,7 @@ import entities.OrderMaster;
 import fish.payara.cloud.connectors.kafka.api.KafkaConnection;
 import fish.payara.cloud.connectors.kafka.api.KafkaConnectionFactory;
 import java.io.Console;
+import java.util.concurrent.TimeUnit;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 import javax.annotation.Resource;
@@ -69,7 +70,13 @@ public class PaymentBean implements PaymentBeanLocal {
                     con.send(new ProducerRecord("user-request", paymentRequestKey, order.getUserId().getId()));
                     //Below is the api call
                     //Double userCredits = custCli.getUserCredits(order.getUserId().getId());
-                    String customerResponseKey = custHolder.getCustomerResponseFutureKey().get();
+                    
+                   //String customerResponseKey = custHolder.getCustomerResponseFutureKey().get(30, TimeUnit.SECONDS);
+String customerResponseKey = custHolder.getCustomerResponseFutureKey().get();
+                    //String customerResponseKey = custHolder.getCustomerResponseFutureKey().get();
+                    LOGGER.log(Level.INFO, "Customer response key received: " + customerResponseKey);
+
+                    
                     String customerResponseValue = custHolder.getCustomerResponseFutureValue().get();
                     LOGGER.log(Level.INFO, "Customer Res in Payment Bean Logger.....");
                     LOGGER.log(Level.INFO, customerResponseKey);
@@ -95,7 +102,10 @@ public class PaymentBean implements PaymentBeanLocal {
                         throw new Exception("Correlation Id from Customer Service does not match : " + paymentRequestKey);
                     }
                 } catch (Exception ex) {
-                    ex.printStackTrace();
+                        LOGGER.log(Level.SEVERE, "Timeout while waiting for customer response.");
+                        LOGGER.log(Level.SEVERE, ex.getMessage());
+
+                    //ex.printStackTrace();
                 }
                 return phr;
             } else {

@@ -46,25 +46,33 @@ public class CustomerRequestListener implements KafkaListener {
     private KafkaConnectionFactory kafka;
     private static final Logger LOGGER = Logger.getLogger(CustomerRequestListener.class.getName());
 
+    
+    
     @OnRecord(topics = "user-request")
     public void consumer(ConsumerRecord record) throws InterruptedException, ExecutionException {
 //        holder.reset((String)record.key(), (String) record.value(), holder);
+
+   
         String customerRequestValue = (String) record.value();
         String customerRequestKey = (String) record.key();
         LOGGER.log(Level.INFO, "CUSTOMER SERVICE...");
         LOGGER.log(Level.INFO, customerRequestValue);
         LOGGER.log(Level.INFO, customerRequestKey);
-//        holder.getCustomerRequestKey().complete(customerRequestKey);
-//        holder.getCustomerRequestValue().complete(customerRequestValue);
+        
         Double customerResponse = cust.getUserCredits(customerRequestValue);
         LOGGER.log(Level.INFO, Double.toString(customerResponse));
         System.out.println(customerResponse);
+        
+          
+       /* holder.getCustomerRequestKey().complete(customerRequestKey);
+        holder.getCustomerRequestValue().complete(customerRequestValue);*/
+      //  LOGGER.log(Level.INFO, "CUSTOMER request Future key and value completed.");
         try (KafkaConnection con = kafka.createConnection()) {
             con.send(new ProducerRecord("user-response", customerRequestKey, KafkaUtils.doubleToJson(customerResponse)));
         } catch (Exception ex) {
             ex.printStackTrace();
-        }
+        }    }
+
     }
     // Add business logic below. (Right-click in editor and choose
-    // "Insert Code > Add Business Method")
-}
+
